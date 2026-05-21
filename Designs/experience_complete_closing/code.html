@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#8d004e",
+                    "surface-dim": "#131317",
+                    "tertiary-fixed": "#ffdf90",
+                    "on-error-container": "#ffdad6",
+                    "inverse-surface": "#e4e1e7",
+                    "surface-container-lowest": "#0e0e12",
+                    "error-container": "#93000a",
+                    "on-surface-variant": "#e0bec7",
+                    "secondary-fixed-dim": "#5bd5fc",
+                    "secondary-container": "#00a3c8",
+                    "outline-variant": "#584048",
+                    "on-secondary": "#003543",
+                    "primary-container": "#ff4d9d",
+                    "on-error": "#690005",
+                    "surface-variant": "#353439",
+                    "surface-container": "#1f1f23",
+                    "surface-bright": "#39393d",
+                    "on-primary-container": "#5c0030",
+                    "on-tertiary-fixed-variant": "#584400",
+                    "primary-fixed": "#ffd9e3",
+                    "inverse-on-surface": "#303034",
+                    "secondary-fixed": "#b7eaff",
+                    "on-background": "#e4e1e7",
+                    "on-tertiary": "#3d2e00",
+                    "surface-container-highest": "#353439",
+                    "background": "#131317",
+                    "on-primary": "#640036",
+                    "on-surface": "#e4e1e7",
+                    "primary-fixed-dim": "#ffb0ca",
+                    "on-secondary-fixed": "#001f28",
+                    "on-primary-fixed": "#3e001f",
+                    "tertiary-container": "#d2a500",
+                    "surface": "#131317",
+                    "secondary": "#5bd5fc",
+                    "on-secondary-container": "#003341",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#004e61",
+                    "surface-container-high": "#2a292e",
+                    "on-tertiary-container": "#4f3d00",
+                    "surface-tint": "#ffb0ca",
+                    "inverse-primary": "#b80367",
+                    "primary": "#ffb0ca",
+                    "tertiary": "#f0c12c",
+                    "outline": "#a78991",
+                    "tertiary-fixed-dim": "#f0c12c",
+                    "surface-container-low": "#1b1b1f",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "md": "24px",
+                    "safe-margin": "64px",
+                    "lg": "48px",
+                    "sm": "12px",
+                    "base": "8px",
+                    "xl": "80px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-xl": ["Playfair Display"],
+                    "body-md": ["Poppins"],
+                    "body-lg": ["Poppins"],
+                    "label-lg": ["Poppins"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #0B0B0F; overflow-x: hidden; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #ff4d9d 0%, #b80367 100%);
+        }
+        .neon-glow-pink {
+            box-shadow: 0 0 30px rgba(255, 77, 157, 0.3);
+        }
+        .neon-glow-blue {
+            box-shadow: 0 0 30px rgba(91, 213, 252, 0.3);
+        }
+        .watercolor-blob {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            filter: blur(120px);
+            z-index: -1;
+            opacity: 0.15;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Atmospheric Background Elements -->
+<div class="watercolor-blob bg-on-primary-fixed-variant top-[-10%] left-[-10%]"></div>
+<div class="watercolor-blob bg-secondary-container bottom-[-10%] right-[-10%]"></div>
+<!-- Top Navigation Shell (Suppressed for Closing/Success Screen as per guidelines) -->
+<main class="min-h-screen flex flex-col items-center justify-center px-safe-margin py-xl gap-xl relative">
+<!-- Screen 11: Your Journey Awaits Applause! -->
+<section class="w-full max-w-6xl flex flex-col items-center text-center">
+<header class="mb-lg space-y-md">
+<h1 class="font-headline-xl text-headline-xl text-white tracking-tight">Your Journey Awaits Applause!</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    You have navigated the ethereal corridors of the Globe, leaving a trail of curiosity and wonder in your wake.
+                </p>
+</header>
+<!-- Bento Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter w-full mb-xl">
+<!-- Experiences Explored -->
+<div class="glass-panel p-lg rounded-xl flex flex-col items-center justify-center gap-md group hover:bg-white/5 transition-all duration-500">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-primary-container/20 text-primary-container neon-glow-pink">
+<span class="material-symbols-outlined text-4xl">theater_comedy</span>
+</div>
+<div class="text-center">
+<span class="block font-headline-md text-headline-md text-white">12</span>
+<span class="block font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">Experiences Explored</span>
+</div>
+</div>
+<!-- Questions Answered -->
+<div class="glass-panel p-lg rounded-xl flex flex-col items-center justify-center gap-md group hover:bg-white/5 transition-all duration-500">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-secondary-container/20 text-secondary-fixed neon-glow-blue">
+<span class="material-symbols-outlined text-4xl">quiz</span>
+</div>
+<div class="text-center">
+<span class="block font-headline-md text-headline-md text-white">48</span>
+<span class="block font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">Questions Answered</span>
+</div>
+</div>
+<!-- Flower Planted -->
+<div class="glass-panel p-lg rounded-xl flex flex-col items-center justify-center gap-md group hover:bg-white/5 transition-all duration-500">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-tertiary-container/20 text-tertiary neon-glow-pink" style="box-shadow: 0 0 30px rgba(240, 193, 44, 0.2);">
+<span class="material-symbols-outlined text-4xl">local_florist</span>
+</div>
+<div class="text-center">
+<span class="block font-headline-md text-headline-md text-white">1</span>
+<span class="block font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">Flower Planted</span>
+</div>
+</div>
+<!-- Countries Explored -->
+<div class="glass-panel p-lg rounded-xl flex flex-col items-center justify-center gap-md group hover:bg-white/5 transition-all duration-500">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-white/10 text-white">
+<span class="material-symbols-outlined text-4xl">public</span>
+</div>
+<div class="text-center">
+<span class="block font-headline-md text-headline-md text-white">6</span>
+<span class="block font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">Countries Explored</span>
+</div>
+</div>
+</div>
+<button class="signature-gradient text-white px-xl py-lg rounded-full font-label-lg text-label-lg uppercase tracking-widest neon-glow-pink hover:scale-105 transition-transform duration-300 active:scale-95">
+                Back to Home
+            </button>
+</section>
+<!-- Divider -->
+<div class="w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+<!-- Screen 12: The End is Just the Beginning -->
+<section class="w-full max-w-6xl py-xl flex flex-col items-center text-center">
+<div class="relative py-xl px-lg">
+<!-- Quotation Mark Decor -->
+<span class="material-symbols-outlined text-primary-container opacity-20 absolute top-0 left-0 text-display-lg" style="font-size: 120px;">format_quote</span>
+<h2 class="font-display-lg text-[64px] leading-tight text-white mb-lg relative z-10 italic">
+                    "The End is Just the Beginning of Imagination."
+                </h2>
+<p class="font-headline-md text-headline-md text-tertiary tracking-widest uppercase mb-xl">
+                    — William Shakespeare
+                </p>
+</div>
+<!-- Detailed Visual Card for The Future -->
+<div class="relative w-full rounded-2xl overflow-hidden glass-panel mb-xl border border-white/10 h-[400px] flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A cinematic, low-angle shot of a classic Elizabethan theatre stage reimagined with futuristic neon lighting. Ethereal holographic particles drift through the dark space, catching glows of pink and blue. The wooden architecture of the stage contrasts with digital light beams, creating a techno-renaissance atmosphere that feels mysterious and inspiring. The lighting is dramatic, with deep shadows and high-contrast highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOU1HxW00wfGEeJSQ6-OVfg1BqPVcMiRuUjs9S6nQ-11lhvUsvl9-6zrgrOwN274lWt5rIXjRJco-ZjvDEWrMZSAnMdpkWGzNXlGllkmUbYU_4lUgj3FdgQ6IqN1ProSO5AigBbg5Ypq16vxdkX9PFC9RqqdyQAgc3bXhOhVXCaexdbkRMdvXD8UG2viDGOXl7BCRcIKn6yY2326NSLw-WAFHK-Mof0K1kAn6IBP0G2voa40LoMqcgkEWccjgjyB83H0U0Xp5sSnA"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="relative z-10 p-lg text-center">
+<h3 class="font-headline-md text-headline-md text-white mb-md">Choose Your Next Act</h3>
+<div class="flex flex-wrap justify-center gap-lg">
+<!-- Navigation Buttons -->
+<div class="flex flex-col items-center gap-sm group cursor-pointer">
+<div class="w-20 h-20 rounded-xl glass-panel border border-pink-500/30 flex items-center justify-center group-hover:bg-primary-container group-hover:text-white transition-all duration-500 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl">auto_awesome_motion</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface-variant group-hover:text-white transition-colors">Explore Again</span>
+</div>
+<div class="flex flex-col items-center gap-sm group cursor-pointer">
+<div class="w-20 h-20 rounded-xl glass-panel border border-tertiary/30 flex items-center justify-center group-hover:bg-tertiary group-hover:text-on-tertiary transition-all duration-500 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl">psychology_alt</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface-variant group-hover:text-white transition-colors">Visit Garden</span>
+</div>
+<div class="flex flex-col items-center gap-sm group cursor-pointer">
+<div class="w-20 h-20 rounded-xl glass-panel border border-secondary/30 flex items-center justify-center group-hover:bg-secondary group-hover:text-on-secondary transition-all duration-500 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl">public</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface-variant group-hover:text-white transition-colors">Explore World</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary CTA -->
+<div class="flex gap-lg">
+<button class="px-lg py-md border border-white/20 rounded-full font-label-lg text-label-lg text-white hover:bg-white/5 transition-all">
+                    Download Journal
+                </button>
+<button class="px-lg py-md border border-white/20 rounded-full font-label-lg text-label-lg text-white hover:bg-white/5 transition-all">
+                    Share Memory
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Identity -->
+<footer class="w-full py-xl px-safe-margin flex justify-between items-end border-t border-white/5 bg-surface-container-lowest/50 backdrop-blur-md">
+<div class="space-y-xs">
+<h4 class="font-headline-md text-headline-md text-white">Craiova Shakespeare</h4>
+<p class="font-body-md text-on-surface-variant opacity-60">International Theatre Festival © 2024</p>
+</div>
+<div class="flex items-center gap-lg">
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-white">Kiosk ID: ROM-CR-012</p>
+<p class="font-body-md text-primary-fixed-dim">Status: Synchronized</p>
+</div>
+<div class="w-12 h-12 glass-panel flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined text-white">castle</span>
+</div>
+</div>
+</footer>
+</body></html>

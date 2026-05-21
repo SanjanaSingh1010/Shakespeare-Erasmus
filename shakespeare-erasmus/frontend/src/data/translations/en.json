@@ -1,0 +1,304 @@
+{
+  "entryPortal": {
+    "heading": "Step into",
+    "title": "THE WORLD OF SHAKESPEARE",
+    "subtitle": "Stories. Emotions. Legacies. Yours to discover.",
+    "touchToBegin": "TOUCH TO BEGIN",
+    "selectLanguage": "Select Language"
+  },
+  "mainHub": {
+    "heading": "WHAT STORY WILL YOU LIVE TODAY?",
+    "subtitle": "Step into the spotlight and define your path through the annals of the Globe.",
+    "cards": {
+      "discoverYourself": {
+        "title": "DISCOVER YOURSELF",
+        "description": "The inner soliloquy of your own dramatic journey.",
+        "tagline": "SOLILOQUY"
+      },
+      "meetTheCharacter": {
+        "title": "MEET THE CHARACTER",
+        "description": "Engage with the legends of the stage in real-time.",
+        "tagline": "PERSONA"
+      },
+      "discoverEvents": {
+        "title": "DISCOVER EVENTS",
+        "description": "Explore live performances happening around you.",
+        "tagline": "SPECTACLE"
+      },
+      "plantYourLegacy": {
+        "title": "PLANT YOUR LEGACY",
+        "description": "Cultivate the seeds of wisdom for future eras.",
+        "tagline": "HERITAGE"
+      },
+      "exploreWorld": {
+        "title": "EXPLORE THE WORLD",
+        "description": "Navigate the global landscape of the Erasmus project.",
+        "tagline": "VOYAGE"
+      }
+    }
+  },
+  "plantYourLegacy": {
+    "title": "Plant Your Legacy",
+    "subtitle": "Define your presence in the Festival's garden. Every name is a seed, every message a blossom.",
+    "step1": "STEP 1 OF 3",
+    "yourName": "YOUR NAME",
+    "enterName": "Enter your name",
+    "yourMessage": "YOUR MESSAGE",
+    "characterLimit": "200 CHARACTER LIMIT",
+    "writeMessage": "Write your message...",
+    "continueToPlant": "CONTINUE TO PLANT",
+    "quote": "\"A rose by any other name would smell as sweet.\"",
+    "quoteSource": "— Romeo & Juliet, Act II, Scene II",
+    "joinGarden": "Join the eternal garden. Plant your words into the festival's digital soil and watch your legacy bloom for generations of theater lovers.",
+    "errors": {
+      "nameRequired": "Your name is required.",
+      "messageRequired": "A message is required.",
+      "selectFlowerError": "Please choose a flower before continuing."
+    },
+    "step2": "STEP 2 OF 3",
+    "chooseFlower": "CHOOSE YOUR FLOWER",
+    "everyFlower": "Every flower carries a meaning. Choose the one that speaks to you.",
+    "step3": "STEP 3 OF 3",
+    "flowerPlanted": "Your flower has been planted in the Shakespeare Garden.",
+    "viewGarden": "VIEW GARDEN",
+    "yourFlower": "YOUR FLOWER",
+    "plantedOn": "PLANTED ON",
+    "step3Quote": "\"Nature hath framed strange fellows in her time.\" — Your legacy now blooms alongside the greats.",
+    "flowers": {
+      "rose": { "name": "Rose", "meaning": "Love & Passion" },
+      "lily": { "name": "Lily", "meaning": "Purity & Rebirth" },
+      "sunflower": { "name": "Sunflower", "meaning": "Loyalty & Adoration" },
+      "lotus": { "name": "Lotus", "meaning": "Enlightenment" },
+      "tulip": { "name": "Tulip", "meaning": "Deep Love" },
+      "iris": { "name": "Iris", "meaning": "Wisdom & Hope" },
+      "daisy": { "name": "Daisy", "meaning": "Innocence" },
+      "orchid": { "name": "Orchid", "meaning": "Exotic Beauty" },
+      "peony": { "name": "Peony", "meaning": "Prosperity" },
+      "lavender": { "name": "Lavender", "meaning": "Serenity & Grace" }
+    }
+  },
+  "garden": {
+    "title": "The Shakespeare Garden",
+    "subtitle": "A living tapestry of legacies, messages, and blossoms.",
+    "liveUpdating": "Live · updating in real time",
+    "searchPlaceholder": "Search by name or message...",
+    "clear": "Clear",
+    "legaciesPlantedCount": "{count} legacies planted",
+    "legacyPlantedCount": "1 legacy planted",
+    "resultsFound": "{count} results found",
+    "resultFound": "1 result found",
+    "totalFlowers": "TOTAL FLOWERS PLANTED",
+    "flowersToday": "FLOWERS TODAY",
+    "peopleParticipated": "PEOPLE PARTICIPATED",
+    "latestBloom": "Latest Bloom",
+    "plantYourFlower": "PLANT YOUR FLOWER",
+    "beFirstToPlant": "Be the First to Plant",
+    "emptyState": "The garden awaits its first bloom.",
+    "noResults": "No legacies found for \"{search}\"",
+    "exploreWorld": "EXPLORE WORLD"
+  },
+  "discoverEvents": {
+    "title": "DISCOVER EVENTS",
+    "subtitle": "Explore plays and performances at the Craiova International Shakespeare Festival.",
+    "filters": {
+      "allEvents": "ALL EVENTS",
+      "plays": "PLAYS",
+      "workshops": "WORKSHOPS",
+      "talks": "TALKS",
+      "exhibitions": "EXHIBITIONS"
+    },
+    "searchPlaceholder": "Search events...",
+    "viewDetails": "VIEW DETAILS",
+    "register": "REGISTER"
+  },
+  "journeySummary": {
+    "heading": "Your Journey Awaits Applause!",
+    "subtitle": "You have navigated the ethereal corridors of the Globe, leaving a trail of curiosity and wonder in your wake.",
+    "experiencesExplored": "EXPERIENCES EXPLORED",
+    "questionsAnswered": "QUESTIONS ANSWERED",
+    "flowerPlanted": "FLOWER PLANTED",
+    "countriesExplored": "COUNTRIES EXPLORED",
+    "backToHome": "BACK TO HOME",
+    "exploreAgain": "EXPLORE AGAIN",
+    "seeGarden": "SEE THE GARDEN"
+  },
+  "layout": {
+    "discover": "Discover",
+    "events": "Events",
+    "legacy": "Legacy",
+    "globe": "Globe"
+  },
+  "chatbot": {
+    "avatarIntro": "Hello, dreamer! I'm here to help you find which Shakespearean character mirrors your soul. Shall we begin?",
+    "avatarSuccess": "Excellent! Every answer reveals another layer of your soul. Keep going…",
+    "selfDiscovery": "Self Discovery",
+    "stepOf": "Step {step} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "behold": "Behold! You are most like…",
+    "definingVirtues": "Defining Virtues",
+    "meetCharacter": "MEET YOUR CHARACTER",
+    "continueJourney": "CONTINUE YOUR JOURNEY",
+    "retakeQuiz": "Retake the quiz",
+    "questions": {
+      "q1": {
+        "text": "When faced with a challenge, how do you usually respond?",
+        "options": {
+          "A": "Head-on with courage",
+          "B": "Deep thinking before acting",
+          "C": "Trust my feelings",
+          "D": "Avoid conflict when possible"
+        }
+      },
+      "q2": {
+        "text": "What do you value most in others?",
+        "options": {
+          "A": "Strength and loyalty",
+          "B": "Intelligence and deep conversation",
+          "C": "Empathy and passion",
+          "D": "Playfulness and humor"
+        }
+      },
+      "q3": {
+        "text": "How would your friends describe you?",
+        "options": {
+          "A": "Introspective and quiet",
+          "B": "Passionate and impulsive",
+          "C": "Witty and unpredictable",
+          "D": "Wise and authoritative"
+        }
+      },
+      "q4": {
+        "text": "Your greatest fear is…",
+        "options": {
+          "A": "Being lied to or betrayed",
+          "B": "Losing control of destiny",
+          "C": "Losing someone you love",
+          "D": "Being trapped or bored"
+        }
+      },
+      "q5": {
+        "text": "In a group, you tend to be…",
+        "options": {
+          "A": "The quiet observer",
+          "B": "The bold leader",
+          "C": "The romantic heart",
+          "D": "The mischievous one"
+        }
+      },
+      "q6": {
+        "text": "When wronged, you…",
+        "options": {
+          "A": "Plan a careful revenge",
+          "B": "Act immediately on rage",
+          "C": "Forgive but never forget",
+          "D": "Turn it into a joke"
+        }
+      },
+      "q7": {
+        "text": "Your relationship with magic/fate is…",
+        "options": {
+          "A": "I question everything",
+          "B": "I seek to control it",
+          "C": "I surrender to it",
+          "D": "I play with it for fun"
+        }
+      },
+      "q8": {
+        "text": "Your ideal world is one with…",
+        "options": {
+          "A": "Order, truth, and clarity",
+          "B": "Passion and intensity",
+          "C": "Endless love and beauty",
+          "D": "Chaos, wonder, and play"
+        }
+      },
+      "q9": {
+        "text": "Which word resonates most with you?",
+        "options": {
+          "A": "Contemplation",
+          "B": "Devotion",
+          "C": "Conquest",
+          "D": "Mischief"
+        }
+      },
+      "q10": {
+        "text": "What is your greatest strength?",
+        "options": {
+          "A": "Intelligence and insight",
+          "B": "Charisma and boldness",
+          "C": "Empathy and compassion",
+          "D": "Creativity and humor"
+        }
+      },
+      "q11": {
+        "text": "How do you handle loss?",
+        "options": {
+          "A": "Internalize and overthink",
+          "B": "Channel it into action",
+          "C": "Grieve openly and deeply",
+          "D": "Distract myself quickly"
+        }
+      },
+      "q12": {
+        "text": "Your relationship to power is…",
+        "options": {
+          "A": "I question its legitimacy",
+          "B": "I crave it deeply",
+          "C": "I use it to protect others",
+          "D": "I prefer freedom over power"
+        }
+      }
+    },
+    "characters": {
+      "hamlet": {
+        "name": "HAMLET",
+        "description": "Like Hamlet, you are a deep introspective soul who questions the world around you. Your mind is your greatest weapon and your greatest burden.",
+        "archetypes": ["The Thinker", "The Dreamer", "The Seeker of Truth"],
+        "strengths": ["Deep Thinker", "Highly Intuitive", "Seeks Meaning", "Loyal & Honest"],
+        "quote": "\"To be, or not to be, that is the question.\"",
+        "play": "Hamlet"
+      },
+      "macbeth": {
+        "name": "MACBETH",
+        "description": "Like Macbeth, you are driven by passion, ambition, and a relentless desire to carve your own path. Beware of letting your ambition cloud your judgment.",
+        "archetypes": ["The Ambitious", "The Leader", "The Tragic Hero"],
+        "strengths": ["Decisive", "Natural Leader", "Highly Focused", "Bold Visionary"],
+        "quote": "\"Stars, hide your fires; let not light see my black and deep desires.\"",
+        "play": "Macbeth"
+      },
+      "othello": {
+        "name": "OTHELLO",
+        "description": "Like Othello, you possess a noble heart, intense passion, and unwavering loyalty. You feel everything deeply, which makes you both powerful and vulnerable.",
+        "archetypes": ["The Noble Warrior", "The Passionate", "The Tragic Lover"],
+        "strengths": ["Unwavering Loyalty", "Noble Character", "Incredible Passion", "Courageous Spirit"],
+        "quote": "\"I loved not wisely but too well.\"",
+        "play": "Othello"
+      },
+      "juliet": {
+        "name": "JULIET",
+        "description": "Like Juliet, your heart is filled with pure, fierce love, courage, and a beautiful romantic spirit. You are willing to defy the stars for what you believe in.",
+        "archetypes": ["The Romantic", "The Brave Soul", "The Idealist"],
+        "strengths": ["Fierce Love", "Immense Courage", "Unyielding Devotion", "Pure Idealism"],
+        "quote": "\"My bounty is as boundless as the sea, my love as deep.\"",
+        "play": "Romeo and Juliet"
+      },
+      "puck": {
+        "name": "PUCK",
+        "description": "Like Puck, you are a joyful, chaotic, and mischievous spirit who loves play, laughter, and magic. You bring color and wonder wherever you go.",
+        "archetypes": ["The Trickster", "The Free Spirit", "The Messenger of Joy"],
+        "strengths": ["Playful Wit", "Adaptable Nature", "Brings Laughter", "Magical Charm"],
+        "quote": "\"Lord, what fools these mortals be!\"",
+        "play": "A Midsummer Night's Dream"
+      },
+      "prospero": {
+        "name": "PROSPERO",
+        "description": "Like Prospero, you are a wise, powerful master of your own destiny, possessing deep knowledge, control, and ultimately, a great capacity for forgiveness.",
+        "archetypes": ["The Sage", "The Architect of Fate", "The Forgiving"],
+        "strengths": ["Deep Wisdom", "Self-Mastery", "Creative Power", "Great Mercy"],
+        "quote": "\"We are such stuff as dreams are made on.\"",
+        "play": "The Tempest"
+      }
+    }
+  }
+}

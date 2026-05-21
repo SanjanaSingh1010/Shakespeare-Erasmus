@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&amp;family=Noto+Serif:wght@600;700&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#6ed7d7",
+                    "on-tertiary": "#003737",
+                    "surface-container-low": "#1b1b1f",
+                    "on-surface": "#e4e1e7",
+                    "on-primary-container": "#ffc3ec",
+                    "tertiary-fixed": "#8bf3f4",
+                    "surface-container": "#1f1f23",
+                    "primary": "#fface8",
+                    "on-error-container": "#ffdad6",
+                    "on-background": "#e4e1e7",
+                    "on-primary-fixed-variant": "#840076",
+                    "on-tertiary-fixed-variant": "#004f50",
+                    "surface-bright": "#39393d",
+                    "on-secondary": "#621100",
+                    "on-secondary-fixed": "#3d0700",
+                    "inverse-primary": "#a32691",
+                    "primary-fixed-dim": "#fface8",
+                    "secondary-fixed": "#ffdad2",
+                    "on-primary-fixed": "#3a0033",
+                    "inverse-on-surface": "#303034",
+                    "surface-container-high": "#2a292e",
+                    "on-primary": "#5e0053",
+                    "surface-dim": "#131317",
+                    "surface-tint": "#fface8",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#ffece8",
+                    "on-tertiary-container": "#7de6e6",
+                    "tertiary-container": "#006768",
+                    "tertiary": "#6ed7d7",
+                    "primary-fixed": "#ffd7f0",
+                    "secondary": "#ffb4a2",
+                    "surface-container-lowest": "#0e0e12",
+                    "on-surface-variant": "#d8c0ce",
+                    "on-tertiary-fixed": "#002020",
+                    "surface-container-highest": "#353439",
+                    "background": "#131317",
+                    "outline": "#a08b98",
+                    "inverse-surface": "#e4e1e7",
+                    "outline-variant": "#53424d",
+                    "surface": "#131317",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed-variant": "#8a1c00",
+                    "primary-container": "#a0238e",
+                    "on-error": "#690005",
+                    "secondary-fixed-dim": "#ffb4a2",
+                    "surface-variant": "#353439",
+                    "secondary-container": "#cf2e00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-edge": "40px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Be Vietnam Pro"],
+                    "display-lg": ["Noto Serif"],
+                    "headline-md": ["Noto Serif"],
+                    "body-sm": ["Be Vietnam Pro"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .spotlight {
+            background: radial-gradient(circle at center, rgba(160, 35, 142, 0.15) 0%, transparent 70%);
+        }
+        .particle-overlay {
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-lg min-h-screen selection:bg-primary-container selection:text-white overflow-x-hidden">
+<!-- Header -->
+<header class="bg-slate-950/40 backdrop-blur-lg font-serif antialiased tracking-tight border-b border-white/15 shadow-[0_0_20px_rgba(160,35,142,0.15)] flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50">
+<div class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-fuchsia-600 via-orange-500 to-teal-400">
+            Shakespeare Erasmus
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-300 hover:text-white transition-colors" href="#">Garden</a>
+<a class="text-fuchsia-400 border-b-2 border-fuchsia-500 pb-1" href="#">Globe</a>
+<a class="text-slate-300 hover:text-white transition-colors" href="#">Archives</a>
+<a class="text-slate-300 hover:text-white transition-colors" href="#">Theatre</a>
+</nav>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="bg-slate-900/50 border border-white/10 rounded-full pl-10 pr-4 py-2 text-sm focus:outline-none focus:border-fuchsia-500 transition-all w-64" placeholder="Search the collection..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-slate-300 hover:text-white transition-all">auto_awesome</button>
+<button class="bg-primary-container text-white px-6 py-2 rounded-full font-label-caps tracking-widest hover:brightness-110 active:scale-95 transition-all shadow-[0_0_15px_rgba(160,35,142,0.4)]">
+                Begin Journey
+            </button>
+</div>
+</header>
+<main class="relative py-section-gap px-margin-edge min-h-[calc(100vh-80px)] flex items-center justify-center">
+<!-- Background Elements -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="spotlight absolute -top-1/4 -left-1/4 w-full h-full opacity-50"></div>
+<div class="spotlight absolute -bottom-1/4 -right-1/4 w-full h-full opacity-30"></div>
+<div class="absolute top-20 right-10 w-96 h-96 bg-secondary-container/10 rounded-full blur-[120px]"></div>
+</div>
+<!-- Chat Container -->
+<div class="w-full max-w-4xl glass-panel rounded-lg overflow-hidden flex flex-col relative z-10 shadow-2xl">
+<div class="particle-overlay absolute inset-0 opacity-20 pointer-events-none"></div>
+<!-- Progress Bar -->
+<div class="w-full h-1 bg-white/5 relative">
+<div class="absolute top-0 left-0 h-full bg-gradient-to-r from-tertiary to-primary w-[12.5%] transition-all duration-700 shadow-[0_0_10px_#6ed7d7]"></div>
+</div>
+<div class="p-8 md:p-12 flex flex-col h-full">
+<!-- Progress Label -->
+<div class="flex justify-between items-center mb-8">
+<span class="font-label-caps text-on-surface-variant">Step 1 of 8</span>
+<span class="font-label-caps text-tertiary-fixed-dim">Self Discovery</span>
+</div>
+<!-- Avatar Section -->
+<div class="flex items-start gap-6 mb-10">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-slate-800 to-slate-950 flex items-center justify-center border border-white/15 shadow-xl shrink-0">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</div>
+<div class="flex flex-col gap-4 max-w-lg">
+<div class="bg-tertiary-container/30 border border-tertiary/20 text-on-tertiary-container p-5 rounded-tr-2xl rounded-br-2xl rounded-bl-2xl shadow-[0_0_30px_rgba(0,103,104,0.1)]">
+<p class="font-body-lg">Hello, dreamer! I'm here to help you find which Shakespearean character mirrors your soul. Shall we begin?</p>
+</div>
+</div>
+</div>
+<!-- Question Section -->
+<div class="ml-20 mb-12">
+<h2 class="font-headline-md text-on-surface mb-8">When faced with a challenge, how do you usually respond?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="glass-panel text-left p-6 rounded-lg group hover:border-tertiary/40 hover:bg-white/10 transition-all duration-300 flex items-center gap-4">
+<span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-xs font-label-caps group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">A</span>
+<span class="text-body-lg">Head-on courage</span>
+</button>
+<button class="glass-panel text-left p-6 rounded-lg group hover:border-tertiary/40 hover:bg-white/10 transition-all duration-300 flex items-center gap-4">
+<span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-xs font-label-caps group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">B</span>
+<span class="text-body-lg">Deep thinking</span>
+</button>
+<button class="glass-panel text-left p-6 rounded-lg group hover:border-tertiary/40 hover:bg-white/10 transition-all duration-300 flex items-center gap-4">
+<span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-xs font-label-caps group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">C</span>
+<span class="text-body-lg">Trust feelings</span>
+</button>
+<button class="glass-panel text-left p-6 rounded-lg group hover:border-tertiary/40 hover:bg-white/10 transition-all duration-300 flex items-center gap-4">
+<span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-xs font-label-caps group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">D</span>
+<span class="text-body-lg">Avoid conflict</span>
+</button>
+</div>
+</div>
+<!-- Navigation -->
+<div class="mt-auto flex justify-between items-center pt-8 border-t border-white/5">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-white transition-colors group">
+<span class="material-symbols-outlined group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span class="font-label-caps">PREVIOUS</span>
+</button>
+<button class="flex items-center gap-2 bg-white/10 hover:bg-white/20 px-8 py-3 rounded-full transition-all group">
+<span class="font-label-caps tracking-widest text-white">NEXT</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute left-10 bottom-20 w-64 h-64 opacity-20 pointer-events-none">
+<img alt="Portrait of an Elizabethan scholar" class="w-full h-full object-cover rounded-full grayscale" data-alt="A vintage, detailed charcoal illustration of an Elizabethan era scholar in high-contrast dark tones. The subject has a pensive expression, with intricate textures on their ruff collar and dark velvet robes. The background is a soft, smoky charcoal wash that blends into the deep dark theme of the UI. Cinematic lighting emphasizes the textures of the parchment-like skin and the fine lines of the drawing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6n1BLgnDkJtdx67JOkB85ZjcDKfC6s0u4nidAPsveLSeciLjGZcZxYx7EfbVrzl261LrfBOL_FdPFtdJJNqoqZEWDbLHcrl6k7RieEZZWbGHADj0-pcPf381MC-UCEx_CuFSGXAuH5vIlRgo2hSpwSLdvqQII2CKWTPfuxK26-gc7JK3JttjjRQJnzZyc9MDZDOmnJynTuMvkxj72TKbOJv5KrB6dvd7Z-9338IU8XlXCw1GGhzxoUhfHrZcRIpgnC7mz37wY_zle"/>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950/80 backdrop-blur-xl border-t border-white/10 py-12 relative z-20">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-8">
+<div class="font-sans text-sm uppercase tracking-widest text-slate-500 mb-6 md:mb-0">
+                © 2024 Shakespeare Erasmus Project. Crafted in the spirit of the Bard.
+            </div>
+<div class="flex gap-8">
+<a class="font-sans text-sm uppercase tracking-widest text-slate-500 hover:text-fuchsia-400 transition-colors" href="#">Terms of Service</a>
+<a class="font-sans text-sm uppercase tracking-widest text-slate-500 hover:text-fuchsia-400 transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-sm uppercase tracking-widest text-slate-500 hover:text-fuchsia-400 transition-colors" href="#">Contact</a>
+<a class="font-sans text-sm uppercase tracking-widest text-slate-500 hover:text-fuchsia-400 transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+</body></html>

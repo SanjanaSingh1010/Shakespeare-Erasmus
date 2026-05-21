@@ -1,0 +1,304 @@
+{
+  "entryPortal": {
+    "heading": "Entrez dans",
+    "title": "LE MONDE DE SHAKESPEARE",
+    "subtitle": "Histoires. Émotions. Héritages. À vous de découvrir.",
+    "touchToBegin": "TOUCHEZ POUR COMMENCER",
+    "selectLanguage": "Sélectionner la Langue"
+  },
+  "mainHub": {
+    "heading": "QUELLE HISTOIRE ALLEZ-VOUS VIVRE AUJOURD'HUI ?",
+    "subtitle": "Entrez sous les feux de la rampe et définissez votre chemin à travers les annales du Globe.",
+    "cards": {
+      "discoverYourself": {
+        "title": "DÉCOUVREZ-VOUS",
+        "description": "Le soliloque intérieur de votre propre voyage dramatique.",
+        "tagline": "SOLILOQUE"
+      },
+      "meetTheCharacter": {
+        "title": "RENCONTREZ LE PERSONNAGE",
+        "description": "Engagez-vous avec les légendes de la scène en temps réel.",
+        "tagline": "PERSONNAGE"
+      },
+      "discoverEvents": {
+        "title": "DÉCOUVREZ DES ÉVÉNEMENTS",
+        "description": "Explorez des spectacles en direct qui se déroulent autour de vous.",
+        "tagline": "SPECTACLE"
+      },
+      "plantYourLegacy": {
+        "title": "PLANTER VOTRE HÉRITAGE",
+        "description": "Cultivez les graines de la sagesse pour les ères futures.",
+        "tagline": "HÉRITAGE"
+      },
+      "exploreWorld": {
+        "title": "EXPLORER LE MONDE",
+        "description": "Naviguez dans le paysage mondial du projet Erasmus.",
+        "tagline": "VOYAGE"
+      }
+    }
+  },
+  "plantYourLegacy": {
+    "title": "Planter Votre Héritage",
+    "subtitle": "Définissez votre présence dans le jardin du Festival. Chaque nom est une graine, chaque message une fleur.",
+    "step1": "ÉTAPE 1 SUR 3",
+    "yourName": "VOTRE NOM",
+    "enterName": "Entrez votre nom",
+    "yourMessage": "VOTRE MESSAGE",
+    "characterLimit": "LIMITE DE 200 CARACTÈRES",
+    "writeMessage": "Écrivez votre message...",
+    "continueToPlant": "CONTINUER POUR PLANTER",
+    "quote": "\"Une rose sous tout autre nom sentirait aussi bon.\"",
+    "quoteSource": "— Roméo et Juliette, Acte II, Scène II",
+    "joinGarden": "Rejoignez le jardin éternel. Plantez vos mots dans le sol numérique du festival et regardez votre héritage s'épanouir pour des générations d'amateurs de théâtre.",
+    "errors": {
+      "nameRequired": "Votre nom est requis.",
+      "messageRequired": "Un message est requis.",
+      "selectFlowerError": "Veuillez choisir une fleur avant de continuer."
+    },
+    "step2": "ÉTAPE 2 SUR 3",
+    "chooseFlower": "CHOISISSEZ VOTRE FLEUR",
+    "everyFlower": "Chaque fleur a une signification. Choisissez celle qui vous parle.",
+    "step3": "ÉTAPE 3 SUR 3",
+    "flowerPlanted": "Votre fleur a été plantée dans le Jardin Shakespeare.",
+    "viewGarden": "VOIR LE JARDIN",
+    "yourFlower": "VOTRE FLEUR",
+    "plantedOn": "PLANTÉ LE",
+    "step3Quote": "\"La nature a parfois créé de drôles de corps.\" — Votre héritage fleurit désormais aux côtés des plus grands.",
+    "flowers": {
+      "rose": { "name": "Rose", "meaning": "Amour et Passion" },
+      "lily": { "name": "Lys", "meaning": "Pureté et Renaissance" },
+      "sunflower": { "name": "Tournesol", "meaning": "Loyauté et Adoration" },
+      "lotus": { "name": "Lotus", "meaning": "Illumination" },
+      "tulip": { "name": "Tulipe", "meaning": "Amour Profond" },
+      "iris": { "name": "Iris", "meaning": "Sagesse et Espoir" },
+      "daisy": { "name": "Marguerite", "meaning": "Innocence" },
+      "orchid": { "name": "Orchidée", "meaning": "Beauté Exotique" },
+      "peony": { "name": "Pivoine", "meaning": "Prospérité" },
+      "lavender": { "name": "Lavande", "meaning": "Sérénité et Grâce" }
+    }
+  },
+  "garden": {
+    "title": "Le Jardin Shakespeare",
+    "subtitle": "Une mosaïque vivante d'héritages, de messages et de fleurs.",
+    "liveUpdating": "En direct · mise à jour en temps réel",
+    "searchPlaceholder": "Recherche par nom ou message...",
+    "clear": "Effacer",
+    "legaciesPlantedCount": "{count} héritages plantés",
+    "legacyPlantedCount": "1 héritage planté",
+    "resultsFound": "{count} résultats trouvés",
+    "resultFound": "1 résultat trouvé",
+    "totalFlowers": "TOTAL DE FLEURS PLANTÉES",
+    "flowersToday": "FLEURS AUJOURD'HUI",
+    "peopleParticipated": "PERSONNES PARTICIPANTES",
+    "latestBloom": "Dernière éclosion",
+    "plantYourFlower": "PLANTEZ VOTRE FLEUR",
+    "beFirstToPlant": "Soyez le premier à planter",
+    "emptyState": "Le jardin attend sa première fleur.",
+    "noResults": "Aucun héritage trouvé pour \"{search}\"",
+    "exploreWorld": "EXPLORER LE MONDE"
+  },
+  "discoverEvents": {
+    "title": "DÉCOUVREZ DES ÉVÉNEMENTS",
+    "subtitle": "Explorez des pièces de théâtre et des spectacles au Festival International Shakespeare de Craiova.",
+    "filters": {
+      "allEvents": "TOUS LES ÉVÉNEMENTS",
+      "plays": "PIÈCES DE THÉÂTRE",
+      "workshops": "ATELIERS",
+      "talks": "CONFÉRENCES",
+      "exhibitions": "EXPOSITIONS"
+    },
+    "searchPlaceholder": "Rechercher des événements...",
+    "viewDetails": "VOIR LES DÉTAILS",
+    "register": "S'INSCRIRE"
+  },
+  "journeySummary": {
+    "heading": "Votre Voyage Attend les Applaudissements !",
+    "subtitle": "Vous avez navigué dans les couloirs éthérés du Globe, laissant dans votre sillage une traînée de curiosité et d'émerveillement.",
+    "experiencesExplored": "EXPÉRIENCES EXPLORÉES",
+    "questionsAnswered": "QUESTIONS RÉPONDUES",
+    "flowerPlanted": "FLEUR PLANTÉE",
+    "countriesExplored": "PAYS EXPLORÉS",
+    "backToHome": "RETOUR À L'ACCUEIL",
+    "exploreAgain": "EXPLORER À NOUVEAU",
+    "seeGarden": "VOIR LE JARDIN"
+  },
+  "layout": {
+    "discover": "Découvrir",
+    "events": "Événements",
+    "legacy": "Héritage",
+    "globe": "Globe"
+  },
+  "chatbot": {
+    "avatarIntro": "Bonjour, rêveur ! Je suis là pour vous aider à découvrir quel personnage shakespearien reflète votre âme. Commençons-nous ?",
+    "avatarSuccess": "Excellent ! Chaque réponse révèle une autre facette de votre âme. Continuez...",
+    "selfDiscovery": "Découverte de Soi",
+    "stepOf": "Étape {step} sur {total}",
+    "back": "Retour",
+    "next": "Suivant",
+    "behold": "Regardez ! Vous ressemblez le plus à...",
+    "definingVirtues": "Vertus Définitives",
+    "meetCharacter": "RENCONTREZ VOTRE PERSONNAGE",
+    "continueJourney": "CONTINUER VOTRE VOYAGE",
+    "retakeQuiz": "Refaire le quiz",
+    "questions": {
+      "q1": {
+        "text": "Face à un défi, comment réagissez-vous généralement ?",
+        "options": {
+          "A": "De face, avec courage",
+          "B": "Réflexion profonde avant d'agir",
+          "C": "Faire confiance à mes sentiments",
+          "D": "Éviter les conflits si possible"
+        }
+      },
+      "q2": {
+        "text": "Qu'appréciez-vous le plus chez les autres ?",
+        "options": {
+          "A": "La force et la loyauté",
+          "B": "L'intelligence et les discussions profondes",
+          "C": "L'empathie et la passion",
+          "D": "Le jeu et l'humour"
+        }
+      },
+      "q3": {
+        "text": "Comment vos amis vous décriraient-ils ?",
+        "options": {
+          "A": "Introspectif et calme",
+          "B": "Passionné et impulsif",
+          "C": "Spirituel et imprévisible",
+          "D": "Sage et autoritaire"
+        }
+      },
+      "q4": {
+        "text": "Votre plus grande peur est...",
+        "options": {
+          "A": "Être menti ou trahi",
+          "B": "Perdre le contrôle de mon destin",
+          "C": "Perdre quelqu'un que j'aime",
+          "D": "Être piégé ou s'ennuyer"
+        }
+      },
+      "q5": {
+        "text": "Dans un groupe, vous avez tendance à être...",
+        "options": {
+          "A": "L'observateur silencieux",
+          "B": "Le leader audacieux",
+          "C": "Le cœur romantique",
+          "D": "Le malicieux"
+        }
+      },
+      "q6": {
+        "text": "Quand on vous fait du tort...",
+        "options": {
+          "A": "Planifier une vengeance soignée",
+          "B": "Agir immédiatement sous le coup de la colère",
+          "C": "Pardonner mais ne jamais oublier",
+          "D": "Tourner cela en plaisanterie"
+        }
+      },
+      "q7": {
+        "text": "Votre relation avec la magie ou le destin est...",
+        "options": {
+          "A": "Je remets tout en question",
+          "B": "Je cherche à le contrôler",
+          "C": "Je m'y abandonne",
+          "D": "Je joue avec pour le plaisir"
+        }
+      },
+      "q8": {
+        "text": "Votre monde idéal en est un de...",
+        "options": {
+          "A": "Ordre, vérité et clarté",
+          "B": "Passion et intensité",
+          "C": "Amour et beauté infinis",
+          "D": "Chaos, émerveillement et jeu"
+        }
+      },
+      "q9": {
+        "text": "Quel mot résonne le plus en vous ?",
+        "options": {
+          "A": "Contemplation",
+          "B": "Dévouement",
+          "C": "Conquête",
+          "D": "Espièglerie"
+        }
+      },
+      "q10": {
+        "text": "Quelle est votre plus grande force ?",
+        "options": {
+          "A": "Intelligence et perspicacité",
+          "B": "Charisme et audace",
+          "C": "Empathie et compassion",
+          "D": "Créativité et humour"
+        }
+      },
+      "q11": {
+        "text": "Comment gérez-vous la perte ?",
+        "options": {
+          "A": "Intérioriser et trop réfléchir",
+          "B": "La canaliser dans l'action",
+          "C": "Faire le deuil ouvertement et profondément",
+          "D": "Me distraire rapidement"
+        }
+      },
+      "q12": {
+        "text": "Votre relation avec le pouvoir est...",
+        "options": {
+          "A": "Je remets en question sa légitimité",
+          "B": "Je le désire profondément",
+          "C": "Je l'utilise pour protéger les autres",
+          "D": "Je préfère la liberté au pouvoir"
+        }
+      }
+    },
+    "characters": {
+      "hamlet": {
+        "name": "HAMLET",
+        "description": "Comme Hamlet, vous êtes une âme profondément introspective qui remet en question le monde qui l'entoure. Votre esprit est votre plus grande arme et votre plus grand fardeau.",
+        "archetypes": ["Le Penseur", "Le Rêveur", "Le Chercheur de Vérité"],
+        "strengths": ["Penseur Profond", "Très Intuitif", "Recherche de Sens", "Loyal et Honnête"],
+        "quote": "\"Être ou ne pas être, telle est la question.\"",
+        "play": "Hamlet"
+      },
+      "macbeth": {
+        "name": "MACBETH",
+        "description": "Comme Macbeth, vous êtes poussé par la passion, l'ambition et un désir implacable de tracer votre propre chemin. Attention à ne pas laisser votre ambition obscurcir votre jugement.",
+        "archetypes": ["L'Ambitieux", "Le Leader", "L'Héros Tragique"],
+        "strengths": ["Décisif", "Leader Naturel", "Très Concentré", "Visionnaire Audacieux"],
+        "quote": "\"Étoiles, cachez vos feux; que la lumière ne voie pas mes noirs et profonds désirs.\"",
+        "play": "Macbeth"
+      },
+      "othello": {
+        "name": "OTHELLO",
+        "description": "Comme Othello, vous possédez un cœur noble, une passion intense et une loyauté indéfectible. Vous ressentez tout profondément, ce qui vous rend puissant mais vulnérable.",
+        "archetypes": ["Le Noble Guerrier", "Le Passionné", "L'Amant Tragique"],
+        "strengths": ["Loyauté Indéfectible", "Caractère Noble", "Passion Incroyable", "Esprit Courageux"],
+        "quote": "\"J'ai aimé non pas sagement, mais trop bien.\"",
+        "play": "Othello"
+      },
+      "juliet": {
+        "name": "JULIETTE",
+        "description": "Comme Juliette, votre cœur est rempli d'un amour pur et féroce, de courage et d'un bel esprit romantique. Vous êtes prêt à défier les étoiles pour vos convictions.",
+        "archetypes": ["La Romantique", "L'Âme Courageuse", "L'Idéaliste"],
+        "strengths": ["Amour Féroce", "Immense Courage", "Dévouement Indéfectible", "Idéalisme Pur"],
+        "quote": "\"Ma générosité est aussi illimitée que la mer, mon amour aussi profond.\"",
+        "play": "Roméo et Juliette"
+      },
+      "puck": {
+        "name": "PUCK",
+        "description": "Comme Puck, vous êtes un esprit joyeux, chaotique et espiègle qui aime le jeu, le rire et la magie. Vous apportez de la couleur et de l'émerveillement partout où vous allez.",
+        "archetypes": ["Le Farceur", "L'Esprit Libre", "Le Messager de la Joie"],
+        "strengths": ["Esprit Ludique", "Nature Adaptable", "Apporte le Rire", "Charme Magique"],
+        "quote": "\"Seigneur, quels fous sont ces mortels !\"",
+        "play": "Le Songe d'une nuit d'été"
+      },
+      "prospero": {
+        "name": "PROSPERO",
+        "description": "Comme Prospero, vous êtes un maître sage et puissant de votre propre destin, possédant de profondes connaissances et, finalement, une grande capacité de pardon.",
+        "archetypes": ["Le Sage", "L'Architecte du Destin", "Celui qui Pardonne"],
+        "strengths": ["Profonde Sagesse", "Maîtrise de Soi", "Pouvoir Créatif", "Grande Miséricorde"],
+        "quote": "\"Nous sommes de l'étoffe dont sont faits les rêves.\"",
+        "play": "La Tempête"
+      }
+    }
+  }
+}

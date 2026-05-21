@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;500&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #A0238E 0%, #E43D12 100%);
+        }
+        .spotlight {
+            background: radial-gradient(circle, rgba(160, 35, 142, 0.15) 0%, rgba(19, 19, 23, 0) 70%);
+        }
+        body {
+            background-color: #131317;
+            color: #e4e1e7;
+            overflow-x: hidden;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline-variant": "#53424d",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#131317",
+                      "on-background": "#e4e1e7",
+                      "surface-container-low": "#1b1b1f",
+                      "primary-fixed-dim": "#fface8",
+                      "on-secondary-fixed-variant": "#8a1c00",
+                      "surface": "#131317",
+                      "on-surface-variant": "#d8c0ce",
+                      "background": "#131317",
+                      "secondary": "#ffb4a2",
+                      "on-tertiary-fixed": "#002020",
+                      "on-primary-fixed-variant": "#840076",
+                      "on-primary": "#5e0053",
+                      "primary": "#fface8",
+                      "outline": "#a08b98",
+                      "tertiary-fixed": "#8bf3f4",
+                      "on-surface": "#e4e1e7",
+                      "surface-variant": "#353439",
+                      "error-container": "#93000a",
+                      "surface-container-highest": "#353439",
+                      "inverse-on-surface": "#303034",
+                      "surface-container": "#1f1f23",
+                      "tertiary": "#6ed7d7",
+                      "tertiary-fixed-dim": "#6ed7d7",
+                      "on-secondary": "#621100",
+                      "on-primary-container": "#ffc3ec",
+                      "tertiary-container": "#006768",
+                      "on-primary-fixed": "#3a0033",
+                      "on-error-container": "#ffdad6",
+                      "surface-tint": "#fface8",
+                      "on-secondary-container": "#ffece8",
+                      "inverse-surface": "#e4e1e7",
+                      "secondary-fixed-dim": "#ffb4a2",
+                      "on-error": "#690005",
+                      "surface-bright": "#39393d",
+                      "primary-container": "#a0238e",
+                      "on-tertiary": "#003737",
+                      "primary-fixed": "#ffd7f0",
+                      "on-tertiary-container": "#7de6e6",
+                      "on-tertiary-fixed-variant": "#004f50",
+                      "inverse-primary": "#a32691",
+                      "surface-container-lowest": "#0e0e12",
+                      "on-secondary-fixed": "#3d0700",
+                      "secondary-fixed": "#ffdad2",
+                      "surface-container-high": "#2a292e",
+                      "secondary-container": "#cf2e00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "section-gap": "120px",
+                      "margin-edge": "40px",
+                      "gutter": "24px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Noto Serif"],
+                      "display-lg": ["Noto Serif"],
+                      "body-lg": ["Be Vietnam Pro"],
+                      "body-sm": ["Be Vietnam Pro"],
+                      "label-caps": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="font-body-lg text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-950/40 backdrop-blur-md border-b border-white/10 flex justify-between items-center px-8 py-4 w-full max-w-full">
+<div class="text-2xl font-bold tracking-widest text-fuchsia-500 uppercase font-serif">
+            Shakespeare Festival
+        </div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-300 hover:text-fuchsia-300 transition-colors duration-300 font-serif tracking-tight" href="#">Festival</a>
+<a class="text-slate-300 hover:text-fuchsia-300 transition-colors duration-300 font-serif tracking-tight" href="#">Schedule</a>
+<a class="text-slate-300 hover:text-fuchsia-300 transition-colors duration-300 font-serif tracking-tight" href="#">Legacy</a>
+<a class="text-slate-300 hover:text-fuchsia-300 transition-colors duration-300 font-serif tracking-tight" href="#">About</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-slate-300 hover:text-fuchsia-300" data-icon="account_circle">account_circle</button>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-serif font-bold hover:opacity-80 transition-all">Tickets</button>
+</div>
+</header>
+<main class="flex-grow flex items-stretch pt-20">
+<!-- Split Layout Container -->
+<div class="w-full flex flex-col md:flex-row min-h-[calc(100vh-80px)]">
+<!-- Left Side: Decorative Illustration -->
+<div class="relative w-full md:w-1/2 overflow-hidden bg-surface-container-lowest">
+<img alt="Garden Path" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity" data-alt="A magical garden path winding through a moonlit landscape, with ethereal glowing flora in shades of fuchsia and deep violet. Wisps of mystical fog drift across the stone pathway, illuminated by soft radial beams of light. The atmosphere is cinematic and immersive, echoing a Shakespearean dreamscape with rich textures and deep shadows. The visual style is high-fidelity and artistic, blending nature with theatrical magic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCkxG_uMmlCU-BUTuXbhxZU61ey7ZixhNje-lQ85z0r6cgHxvHXCoqo0C5iq23pFHbXRKdSPNwWBol_9ocRP6T693GsOvMe9MJSHBvLtcga-4_kKAB3xbnMBCbG-Ov1WPcAACRYwsQ94D-xLDHxaqsM4-svFGkKXfABuUFiaQtoFNOpVB5C0lgY1Xh1Mz1djWv2RWzoTWYIRXiHndPjt_Znf7VPU75268QvinPwDSGXg84VrqaxAR-KAZGUL0ZYzJ2ElMXMRgY-kax"/>
+<!-- Lighting Overlays -->
+<div class="absolute inset-0 spotlight opacity-40"></div>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-background to-transparent"></div>
+<!-- Content Overlay on Left -->
+<div class="relative h-full flex flex-col justify-end p-margin-edge z-10 space-y-4 max-w-xl">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase">The Legacy Project</span>
+<h1 class="font-display-lg text-display-lg leading-tight text-white italic">"A rose by any other name would smell as sweet."</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Join the eternal garden. Plant your words into the festival's digital soil and watch your legacy bloom for generations of theater lovers.</p>
+</div>
+</div>
+<!-- Right Side: Form Panel -->
+<div class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 bg-background relative overflow-hidden">
+<!-- Background Spotlights -->
+<div class="absolute top-[-10%] right-[-10%] w-[400px] h-[400px] spotlight rounded-full opacity-30"></div>
+<!-- Glassmorphism Form Card -->
+<div class="glass-panel w-full max-w-md p-8 md:p-10 rounded-lg shadow-2xl relative z-10">
+<div class="flex items-center space-x-2 mb-8">
+<span class="w-8 h-8 rounded-full border border-primary flex items-center justify-center text-primary font-bold text-xs">01</span>
+<div class="h-px flex-grow bg-outline-variant/30"></div>
+<span class="text-on-surface-variant font-label-caps text-[10px] tracking-widest uppercase">Step 1 of 3</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-white mb-2">Plant Your Legacy</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-10">Define your presence in the Festival's garden. Every name is a seed, every message a blossom.</p>
+<form class="space-y-8">
+<!-- Name Field -->
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase" for="name">YOUR NAME</label>
+<div class="relative group">
+<input class="w-full bg-surface-container-lowest border border-white/10 rounded-full px-6 py-4 text-white placeholder-slate-500 focus:ring-0 focus:border-primary-container transition-all outline-none" id="name" name="name" placeholder="Enter your name" type="text"/>
+<div class="absolute inset-0 rounded-full border border-primary-container/0 group-focus-within:border-primary-container/50 pointer-events-none transition-all duration-300"></div>
+</div>
+</div>
+<!-- Message Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase" for="message">YOUR MESSAGE</label>
+<span class="font-label-caps text-[10px] text-on-surface-variant/60">200 CHARACTER LIMIT</span>
+</div>
+<div class="relative group">
+<textarea class="w-full bg-surface-container-lowest border border-white/10 rounded-lg px-6 py-4 text-white placeholder-slate-500 focus:ring-0 focus:border-primary-container transition-all outline-none resize-none" id="message" maxlength="200" name="message" placeholder="Write your message..." rows="4"></textarea>
+<div class="absolute inset-0 rounded-lg border border-primary-container/0 group-focus-within:border-primary-container/50 pointer-events-none transition-all duration-300"></div>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="brand-gradient w-full py-5 rounded-full text-white font-serif font-bold tracking-widest shadow-[0_0_20px_rgba(160,35,142,0.4)] hover:shadow-[0_0_30px_rgba(160,35,142,0.6)] active:scale-95 transition-all uppercase" type="submit">
+                            CONTINUE TO PLANT
+                        </button>
+</form>
+<!-- Particle Effect Mockup -->
+<div class="mt-8 flex justify-center space-x-1 opacity-40">
+<div class="w-1 h-1 bg-white rounded-full"></div>
+<div class="w-1 h-1 bg-white rounded-full"></div>
+<div class="w-1 h-1 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative bottom-0 w-full border-t border-white/15 bg-slate-950/80 backdrop-blur-xl flex flex-col items-center py-12 px-6 space-y-4 w-full">
+<div class="text-lg font-bold text-fuchsia-600 font-serif">Shakespeare Festival</div>
+<div class="flex space-x-6">
+<a class="text-slate-400 hover:text-white transition-all font-serif text-sm italic" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-white transition-all font-serif text-sm italic" href="#">Terms of Service</a>
+<a class="text-slate-400 hover:text-white transition-all font-serif text-sm italic" href="#">Contact Us</a>
+<a class="text-slate-400 hover:text-white transition-all font-serif text-sm italic" href="#">Sponsorship</a>
+</div>
+<p class="text-slate-400 font-serif text-sm italic opacity-60">© 2024 Shakespeare Festival. All Rights Reserved.</p>
+</footer>
+</body></html>

@@ -1,0 +1,304 @@
+{
+  "entryPortal": {
+    "heading": "Intră în",
+    "title": "LUMEA LUI SHAKESPEARE",
+    "subtitle": "Povești. Emoții. Moșteniri. Ale tale să le descoperi.",
+    "touchToBegin": "ATINGE PENTRU A ÎNCEPE",
+    "selectLanguage": "Selectează Limba"
+  },
+  "mainHub": {
+    "heading": "CE POVESTE VEI TRĂI ASTĂZI?",
+    "subtitle": "Pășește în lumina reflectoarelor și definește-ți calea prin analele Globe-ului.",
+    "cards": {
+      "discoverYourself": {
+        "title": "DESCOPERĂ-TE",
+        "description": "Solilocviul interior al propriei tale călătorii dramatice.",
+        "tagline": "SOLILOCVIU"
+      },
+      "meetTheCharacter": {
+        "title": "ÎNTÂLNEȘTE PERSONAJUL",
+        "description": "Interacționează cu legendele scenei în timp real.",
+        "tagline": "PERSONAJ"
+      },
+      "discoverEvents": {
+        "title": "DESCOPERĂ EVENIMENTE",
+        "description": "Explorează spectacole live care au loc în jurul tău.",
+        "tagline": "SPECTACOL"
+      },
+      "plantYourLegacy": {
+        "title": "PLANTEAZĂ-ȚI MOȘTENIREA",
+        "description": "Cultivă semințele înțelepciunii pentru erele viitoare.",
+        "tagline": "MOȘTENIRE"
+      },
+      "exploreWorld": {
+        "title": "EXPLOREAZĂ LUMEA",
+        "description": "Navighează peisajul global al proiectului Erasmus.",
+        "tagline": "CĂLĂTORIE"
+      }
+    }
+  },
+  "plantYourLegacy": {
+    "title": "Plantează-ți Moștenirea",
+    "subtitle": "Definește-ți prezența în grădina Festivalului. Fiecare nume este o sămânță, fiecare mesaj o floare.",
+    "step1": "PASUL 1 DIN 3",
+    "yourName": "NUMELE TĂU",
+    "enterName": "Introdu numele tău",
+    "yourMessage": "MESAJUL TĂU",
+    "characterLimit": "LIMITĂ DE 200 DE CARACTERE",
+    "writeMessage": "Scrie mesajul tău...",
+    "continueToPlant": "CONTINUĂ PENTRU A PLANTA",
+    "quote": "\"Un trandafir cu orice alt nume ar mirosi la fel de dulce.\"",
+    "quoteSource": "— Romeo și Julieta, Actul II, Scena II",
+    "joinGarden": "Alătură-te grădinii eterne. Plantează-ți cuvintele în solul digital al festivalului și privește-ți moștenirea înflorind pentru generații de iubitori de teatru.",
+    "errors": {
+      "nameRequired": "Numele tău este obligatoriu.",
+      "messageRequired": "Un mesaj este obligatoriu.",
+      "selectFlowerError": "Te rugăm să alegi o floare înainte de a continua."
+    },
+    "step2": "PASUL 2 DIN 3",
+    "chooseFlower": "ALEGE FLOAREA TA",
+    "everyFlower": "Fiecare floare poartă un înțeles. Alege-o pe cea care îți vorbește.",
+    "step3": "PASUL 3 DIN 3",
+    "flowerPlanted": "Floarea ta a fost plantată în Grădina Shakespeare.",
+    "viewGarden": "VEZI GRĂDINA",
+    "yourFlower": "FLOAREA TA",
+    "plantedOn": "PLANTATĂ LA",
+    "step3Quote": "„Natura a creat semeni ciudați la vremea ei.” — Moștenirea ta înflorește acum alături de cei mari.",
+    "flowers": {
+      "rose": { "name": "Trandafir", "meaning": "Dragoste și Pasiune" },
+      "lily": { "name": "Crin", "meaning": "Puritate și Renaștere" },
+      "sunflower": { "name": "Floarea-soarelui", "meaning": "Loialitate și Adorație" },
+      "lotus": { "name": "Lotus", "meaning": "Iluminare" },
+      "tulip": { "name": "Lalea", "meaning": "Dragoste Profundă" },
+      "iris": { "name": "Iris", "meaning": "Înțelepciune și Speranță" },
+      "daisy": { "name": "Margaretă", "meaning": "Inocență" },
+      "orchid": { "name": "Orhidee", "meaning": "Frumusețe Exotică" },
+      "peony": { "name": "Bujor", "meaning": "Prosperitate" },
+      "lavender": { "name": "Lavandă", "meaning": "Serenitate și Grație" }
+    }
+  },
+  "garden": {
+    "title": "Grădina Shakespeare",
+    "subtitle": "O tapiserie vie de moșteniri, mesaje și flori.",
+    "liveUpdating": "Live · actualizare în timp real",
+    "searchPlaceholder": "Caută după nume sau mesaj...",
+    "clear": "Șterge",
+    "legaciesPlantedCount": "{count} moșteniri plantate",
+    "legacyPlantedCount": "o moștenire plantată",
+    "resultsFound": "{count} rezultate găsite",
+    "resultFound": "un rezultat găsit",
+    "totalFlowers": "TOTAL FLORI PLANTATE",
+    "flowersToday": "FLORI ASTĂZI",
+    "peopleParticipated": "OAMENI PARTICIPANȚI",
+    "latestBloom": "Ultima floare",
+    "plantYourFlower": "PLANTEAZĂ FLOAREA TA",
+    "beFirstToPlant": "Fii primul care plantează",
+    "emptyState": "Grădina așteaptă prima sa floare.",
+    "noResults": "Nu s-au găsit moșteniri pentru „{search}”",
+    "exploreWorld": "EXPLOREAZĂ LUMEA"
+  },
+  "discoverEvents": {
+    "title": "DESCOPERĂ EVENIMENTE",
+    "subtitle": "Explorează piese și spectacole la Festivalul Internațional Shakespeare Craiova.",
+    "filters": {
+      "allEvents": "TOATE EVENIMENTELE",
+      "plays": "PIESE",
+      "workshops": "ATELIERE",
+      "talks": "DISCUȚII",
+      "exhibitions": "EXPOZIȚII"
+    },
+    "searchPlaceholder": "Caută evenimente...",
+    "viewDetails": "VEZI DETALII",
+    "register": "ÎNREGISTRARE"
+  },
+  "journeySummary": {
+    "heading": "Călătoria Ta Așteaptă Aplauze!",
+    "subtitle": "Ai navigat pe coridoarele eterice ale Globe-ului, lăsând în urmă o dâră de curiozitate și mirare.",
+    "experiencesExplored": "EXPERIENȚE EXPLORATE",
+    "questionsAnswered": "ÎNTREBĂRI RĂSPUNSE",
+    "flowerPlanted": "FLOARE PLANTATĂ",
+    "countriesExplored": "ȚĂRI EXPLORATE",
+    "backToHome": "ÎNAPOI ACASĂ",
+    "exploreAgain": "EXPLOREAZĂ DIN NOU",
+    "seeGarden": "VEZI GRĂDINA"
+  },
+  "layout": {
+    "discover": "Descoperă",
+    "events": "Evenimente",
+    "legacy": "Moștenire",
+    "globe": "Glob"
+  },
+  "chatbot": {
+    "avatarIntro": "Salut, visătorule! Sunt aici să te ajut să descoperi ce personaj shakespearian îți oglindește sufletul. Începem?",
+    "avatarSuccess": "Excelent! Fiecare răspuns dezvăluie o altă latură a sufletului tău. Continuă...",
+    "selfDiscovery": "Descoperirea de Sine",
+    "stepOf": "Pasul {step} din {total}",
+    "back": "Înapoi",
+    "next": "Înainte",
+    "behold": "Iată! Te asemeni cel mai mult cu...",
+    "definingVirtues": "Virtuți Definitorii",
+    "meetCharacter": "ÎNTÂLNEȘTE PERSONAJUL",
+    "continueJourney": "CONTINUĂ CĂLĂTORIA",
+    "retakeQuiz": "Refă testul",
+    "questions": {
+      "q1": {
+        "text": "Când te confrunți cu o provocare, cum reacționezi de obicei?",
+        "options": {
+          "A": "Direct, cu curaj",
+          "B": "Gândesc profund înainte de a acționa",
+          "C": "Am încredere în sentimentele mele",
+          "D": "Evit conflictul când este posibil"
+        }
+      },
+      "q2": {
+        "text": "Ce prețuiești cel mai mult la ceilalți?",
+        "options": {
+          "A": "Puterea și loialitatea",
+          "B": "Inteligența și conversațiile profunde",
+          "C": "Empatia și pasiunea",
+          "D": "Jocul și umorul"
+        }
+      },
+      "q3": {
+        "text": "Cum te-ar descrie prietenii tăi?",
+        "options": {
+          "A": "Introspectiv și liniștit",
+          "B": "Pasionat și impulsiv",
+          "C": "Spiritual și imprevizibil",
+          "D": "Înțelept și autoritar"
+        }
+      },
+      "q4": {
+        "text": "Cea mai mare temere a ta este...",
+        "options": {
+          "A": "Să fiu mințit sau trădat",
+          "B": "Să pierd controlul asupra destinului",
+          "C": "Să pierd pe cineva drag",
+          "D": "Să fiu prins în capcană sau să mă plictisesc"
+        }
+      },
+      "q5": {
+        "text": "Într-un grup, tinzi să fii...",
+        "options": {
+          "A": "Observatorul tăcut",
+          "B": "Liderul îndrăzneț",
+          "C": "Inima romantică",
+          "D": "Cel pus pe șotii"
+        }
+      },
+      "q6": {
+        "text": "Când ți se face o nedreptate...",
+        "options": {
+          "A": "Plănuiesc o răzbunare atentă",
+          "B": "Acționez imediat la furie",
+          "C": "Iert, dar nu uit niciodată",
+          "D": "O transform într-o glumă"
+        }
+      },
+      "q7": {
+        "text": "Relația ta cu magia sau destinul este...",
+        "options": {
+          "A": "Pun totul la îndoială",
+          "B": "Caut să le controlez",
+          "C": "Mă predau lor",
+          "D": "Mă joc cu ele pentru distracție"
+        }
+      },
+      "q8": {
+        "text": "Lumea ta ideală este una cu...",
+        "options": {
+          "A": "Ordine, adevăr și claritate",
+          "B": "Pasiune și intensitate",
+          "C": "Iubire și frumusețe nesfârșite",
+          "D": "Chaos, uimire și joc"
+        }
+      },
+      "q9": {
+        "text": "Care cuvânt rezonează cel mai mult cu tine?",
+        "options": {
+          "A": "Contemplare",
+          "B": "Devotament",
+          "C": "Cucerire",
+          "D": "Șotii"
+        }
+      },
+      "q10": {
+        "text": "Care este cea mai mare calitate a ta?",
+        "options": {
+          "A": "Inteligența și perspicacitatea",
+          "B": "Carisma și îndrăzneala",
+          "C": "Empatia și compasiunea",
+          "D": "Creativitatea și umorul"
+        }
+      },
+      "q11": {
+        "text": "Cum gestionezi pierderea?",
+        "options": {
+          "A": "O interiorizez și mă gândesc prea mult",
+          "B": "O canalizez în acțiune",
+          "C": "Jelesc deschis și profund",
+          "D": "Îmi distrag atenția rapid"
+        }
+      },
+      "q12": {
+        "text": "Relația ta cu puterea este...",
+        "options": {
+          "A": "Îi pun la îndoială legitimitatea",
+          "B": "O râvnesc profund",
+          "C": "O folosesc pentru a-i proteja pe ceilalți",
+          "D": "Prefer libertatea în locul puterii"
+        }
+      }
+    },
+    "characters": {
+      "hamlet": {
+        "name": "HAMLET",
+        "description": "La fel ca Hamlet, ești un suflet profund introspectiv care pune la îndoială lumea din jur. Mintea ta este cea mai mare armă și cea mai grea povară.",
+        "archetypes": ["Gânditorul", "Visătorul", "Căutătorul Adevărului"],
+        "strengths": ["Gânditor Profund", "Foarte Intuitiv", "Caută Sensul", "Loial și Onest"],
+        "quote": "\"A fi sau a nu fi, aceasta-i întrebarea.\"",
+        "play": "Hamlet"
+      },
+      "macbeth": {
+        "name": "MACBETH",
+        "description": "La fel ca Macbeth, ești ghidat de pasiune, ambiție și o dorință neobosită de a-ți croi propriul drum. Ai grijă ca ambiția să nu-ți întunece judecata.",
+        "archetypes": ["Ambițiosul", "Liderul", "Eroul Tragic"],
+        "strengths": ["Hotărât", "Lider Născut", "Foarte Concentrat", "Vizionar Îndrăzneț"],
+        "quote": "\"Ascundeți-vă focul, stelelor; lumina să nu-mi vadă dorințele negre și adânci.\"",
+        "play": "Macbeth"
+      },
+      "othello": {
+        "name": "OTHELLO",
+        "description": "La fel ca Othello, posezi o inimă nobilă, pasiune intensă și loialitate neclintită. Simți totul profund, ceea ce te face puternic, dar și vulnerabil.",
+        "archetypes": ["Războinicul Nobil", "Pasionatul", "Iubitul Tragic"],
+        "strengths": ["Loialitate Neclintită", "Caracter Nobil", "Pasiune Incredibilă", "Spirit Curajos"],
+        "quote": "\"Am iubit nu prea înțelept, ci prea mult.\"",
+        "play": "Othello"
+      },
+      "juliet": {
+        "name": "JULIETA",
+        "description": "La fel ca Julieta, inima ta este plină de dragoste pură și aprigă, curaj și un frumos spirit romantic. Ești dispus să provoci stelele pentru ceea ce crezi.",
+        "archetypes": ["Romantica", "Sufletul Curajos", "Idealista"],
+        "strengths": ["Iubire Aprigă", "Curaj Imens", "Devotament Neclintit", "Idealism Pur"],
+        "quote": "\"Dărnicia mea este la fel de nemărginită ca marea, iubirea mea la fel de adâncă.\"",
+        "play": "Romeo și Julieta"
+      },
+      "puck": {
+        "name": "PUCK",
+        "description": "La fel ca Puck, ești un spirit vesel, haotic și poznaș căruia îi plac jocul, râsul și magia. Aduci culoare și uimire oriunde mergi.",
+        "archetypes": ["Poznașul", "Spiritul Liber", "Mesagerul Bucuriei"],
+        "strengths": ["Duh Șugubăț", "Natură Adaptabilă", "Aduce Râsul", "Farmec Magic"],
+        "quote": "\"Doamne, ce proști sunt muritorii aceștia!\"",
+        "play": "Visul unei nopți de vară"
+      },
+      "prospero": {
+        "name": "PROSPERO",
+        "description": "La fel ca Prospero, ești un stăpân înțelept și puternic al propriului destin, stăpânind cunoștințe profunde și, în cele din urmă, o mare capacitate de iertare.",
+        "archetypes": ["Înțeleptul", "Arhitectul Destinului", "Iertătorul"],
+        "strengths": ["Înțelepciune Profundă", "Autocontrol", "Putere Creatoare", "Mare Îndurare"],
+        "quote": "\"Suntem plăsmuiți din aceeași plămadă ca și visurile.\"",
+        "play": "Furtuna"
+      }
+    }
+  }
+}

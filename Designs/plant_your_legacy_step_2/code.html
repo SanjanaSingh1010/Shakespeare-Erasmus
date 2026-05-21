@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Plant Your Legacy | Shakespeare Festival</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500&amp;family=Inter:wght@600&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#53424d",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#131317",
+                        "on-background": "#e4e1e7",
+                        "surface-container-low": "#1b1b1f",
+                        "primary-fixed-dim": "#fface8",
+                        "on-secondary-fixed-variant": "#8a1c00",
+                        "surface": "#131317",
+                        "on-surface-variant": "#d8c0ce",
+                        "background": "#131317",
+                        "secondary": "#ffb4a2",
+                        "on-tertiary-fixed": "#002020",
+                        "on-primary-fixed-variant": "#840076",
+                        "on-primary": "#5e0053",
+                        "primary": "#fface8",
+                        "outline": "#a08b98",
+                        "tertiary-fixed": "#8bf3f4",
+                        "on-surface": "#e4e1e7",
+                        "surface-variant": "#353439",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#353439",
+                        "inverse-on-surface": "#303034",
+                        "surface-container": "#1f1f23",
+                        "tertiary": "#6ed7d7",
+                        "tertiary-fixed-dim": "#6ed7d7",
+                        "on-secondary": "#621100",
+                        "on-primary-container": "#ffc3ec",
+                        "tertiary-container": "#006768",
+                        "on-primary-fixed": "#3a0033",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#fface8",
+                        "on-secondary-container": "#ffece8",
+                        "inverse-surface": "#e4e1e7",
+                        "secondary-fixed-dim": "#ffb4a2",
+                        "on-error": "#690005",
+                        "surface-bright": "#39393d",
+                        "primary-container": "#a0238e",
+                        "on-tertiary": "#003737",
+                        "primary-fixed": "#ffd7f0",
+                        "on-tertiary-container": "#7de6e6",
+                        "on-tertiary-fixed-variant": "#004f50",
+                        "inverse-primary": "#a32691",
+                        "surface-container-lowest": "#0e0e12",
+                        "on-secondary-fixed": "#3d0700",
+                        "secondary-fixed": "#ffdad2",
+                        "surface-container-high": "#2a292e",
+                        "secondary-container": "#cf2e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-edge": "40px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "body-sm": ["Be Vietnam Pro"],
+                        "label-caps": ["Inter"],
+                        "playfair": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .spotlight {
+            background: radial-gradient(circle at center, rgba(160, 35, 142, 0.15) 0%, transparent 70%);
+        }
+        .particle-overlay {
+            background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .brand-gradient-btn {
+            background: linear-gradient(135deg, #a0238e 0%, #e43d12 100%);
+            box-shadow: 0 0 20px rgba(160, 35, 142, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-lg min-h-screen selection:bg-primary/30">
+<!-- Background Mysticism -->
+<div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="spotlight absolute top-[-10%] left-[-10%] w-[60%] h-[60%] opacity-50"></div>
+<div class="spotlight absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] opacity-30"></div>
+<div class="particle-overlay absolute inset-0 opacity-20"></div>
+</div>
+<!-- Navigation (TopAppBar) -->
+<header class="fixed top-0 w-full z-50 bg-slate-950/40 backdrop-blur-md border-b border-white/10 flex justify-between items-center px-8 py-4 w-full max-w-full">
+<div class="text-2xl font-bold tracking-widest text-fuchsia-500 uppercase font-serif">Shakespeare Festival</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-serif tracking-tight text-slate-300 hover:text-fuchsia-300 transition-colors duration-300" href="#">Festival</a>
+<a class="font-serif tracking-tight text-slate-300 hover:text-fuchsia-300 transition-colors duration-300" href="#">Schedule</a>
+<a class="font-serif tracking-tight text-slate-300 hover:text-fuchsia-300 transition-colors duration-300" href="#">Legacy</a>
+<a class="font-serif tracking-tight text-slate-300 hover:text-fuchsia-300 transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-slate-300 hover:text-fuchsia-300 transition-colors duration-300">account_circle</button>
+<button class="brand-gradient-btn px-6 py-2 rounded-full text-white font-label-caps uppercase tracking-widest text-sm active:opacity-80 active:scale-95 transition-all">Tickets</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="relative z-10 pt-32 pb-24 px- margin-edge max-w-container-max mx-auto">
+<!-- Header Section -->
+<section class="text-center mb-16 space-y-4">
+<h1 class="font-playfair text-display-lg italic tracking-tight text-on-surface">CHOOSE YOUR FLOWER</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto italic">Every flower carries a meaning. Choose the one that speaks to you.</p>
+</section>
+<!-- Flower Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-16">
+<!-- Rose -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-primary-container hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A macro photograph of a deep crimson rose with morning dew drops resting on its velvety petals. The lighting is cinematic, with a soft spotlight effect that highlights the intricate layers of the bloom against a dark, moody background. The overall aesthetic is romantic and mysterious, perfectly aligning with the Shakespearean festival's mystical theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAplRnPrvLwUMueXZldzpvAjnsNQHdt_W9069xeBAlCzERjEZm3sXoVLK4iKQQ9eD7dsMWJzKVVDTihW_WGJZhJ7KvJCPPRTMxG5Ecc-lun1q_z8T5RkAb6uqPd1rU2txj4xnpbKy3zjUzJaMhz0uJEo-3N51TPetVAVTJGCEHuQi5SaBPu8EYYWwJRaPlgBrwNNrSBc2iXh-0LbEY4fn5PvEd-15VDz7AOdUmhJ9l_B9ARczCD9VX6zNeBehtsncdlV_w-9kcZAXPC"/>
+</div>
+<h3 class="font-headline-md text-primary mb-1">Rose</h3>
+<p class="text-body-sm text-on-surface-variant italic">Love &amp; Passion</p>
+</div>
+<!-- Lily -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-tertiary hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="An elegant white lily captured in a minimalist studio setting with dramatic shadows. The flower stands tall with its stamens dusted in gold pollen, symbolizing purity and rebirth. The lighting is cool and ethereal, creating a stark contrast between the bright white petals and the deep charcoal background of the design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuqocbcDuuv3MdfiGUDwi5CHKQslrRiBgewwZZ8DsbJB1UERhdIElU-EPYIKCuIlDiPhn3UVtN0ogMcD0NLC7zcX8aBk69DNHo5Qwb_XRo0UZMjIWFwH7wGnrYxM9llNOThdzlzooRXWN26EcDS-TR_rjP7iaLKYe7OQpebPLHgIwofHaeWnGdUAwKH40aoTSGqYcFVPISJaOV_aOLzFvrtXBJbkH8lQJPm0mfKZizGopsuhD2wCgwIS8wshpGKx4iyWK10bxELfYl"/>
+</div>
+<h3 class="font-headline-md text-tertiary mb-1">Lily</h3>
+<p class="text-body-sm text-on-surface-variant italic">Purity &amp; Rebirth</p>
+</div>
+<!-- Sunflower -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-secondary hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A vibrant sunflower head turning toward a golden light source that mimics a stage spotlight. The rich yellows and deep browns are accentuated by a grainy, film-like texture that suggests a historical festival atmosphere. The composition is tight, focusing on the rhythmic patterns of the seeds in the center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU2NKd-Nrj892dxYAKQaA2E8UdDOl9CEMZmS8Z-AeErIt-fNpITvYajVH3u8CipG-gFl2HlyG9MEextdr9kjs-uHgmd1_of1hU6U24PRNolwBzy8WzaG3fwGEujyVZPR1NDVBlpum_wGaN_-Jp_49h0RzBLFpUZDf4VMz5U1X7g27d8cB3GnDWovvkuR_vTmuFrO4UkHwWxVp-PLw0De_25gznlIbYs9ZrxBOXpdsyau-6FmdSisQNgnxhibu81y7dWBABn6aaRkAz"/>
+</div>
+<h3 class="font-headline-md text-secondary mb-1">Sunflower</h3>
+<p class="text-body-sm text-on-surface-variant italic">Loyalty &amp; Adoration</p>
+</div>
+<!-- Lotus -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-primary hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A pink lotus blossom floating on dark, still water that reflects a starry night sky. The flower appears to glow from within, utilizing the brand's magenta and fuchsia palette. The scene is tranquil and mystical, evoking a sense of spiritual awakening and enlightenment in an immersive theater setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVpR_WPd0jK5Mj0QRVrWiHOriCPbmtJCOPHsNG6XpUykUmbZC3VqGWqFRPHWEpDo5csyLiQV5cMuECR_xq1PITZqngBdcPxuRCFq-dAzA0gJxcculPsqdOZ0tBct4ZnVPSLZPWOzr_rj-tN_bpWKHu_f-_9vPBvcVjmSnBJwayxy7htpe5Nw-Roh6iAyS_Uqc7H4SMexo5CjCYFiXxkZPnYbp2IYwfNfr17K33JdYGQhXdRQVt0Q3nGq7Rz2Q39aXwa-tUfoHtWw4x"/>
+</div>
+<h3 class="font-headline-md text-primary mb-1">Lotus</h3>
+<p class="text-body-sm text-on-surface-variant italic">Enlightenment</p>
+</div>
+<!-- Tulip -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-secondary-container hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A single red tulip standing boldly against a textured dark wall. The petals are sleek and have a glass-like sheen, reflecting the UI's modern mysticism aesthetic. The lighting is sharp and directional, highlighting the graceful curve of the stem and the deep saturation of the flower's color." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAfmq6e80rpThvcwkYgpiNwV1j_xjidYA4pd1P2BnBa2Nc0ZfcACpUF9TBzEZzQyxKVeve7sGaG2rIGVwC9X7cWDG1OSztix-aOsMDtM97kU8ooRfntF-S89RXrNP5uJXMXH-RVCh1F-36Bb-SR7QuDKvNakmFqzzRwXt09z-LhYacQSzIKOw8TSnJWbXZqsbNwucHijqeHX7MZG4Pc7xbuUGMK2qocW8QhhQnCk-nVBBZhyY1SlPKGLtl9dHuGRaMD8Y-R6ALwX4G"/>
+</div>
+<h3 class="font-headline-md text-secondary-container mb-1">Tulip</h3>
+<p class="text-body-sm text-on-surface-variant italic">Deep Love</p>
+</div>
+<!-- Iris -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-tertiary-container hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A royal purple iris with delicate yellow markings on its petals. The flower is shot from a low angle to give it a regal, commanding presence. The background features subtle particle effects that look like magical dust, enhancing the connection to Shakespearean fantasy and creative energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJHrrHSA4KgAsGO7LEEK53a7uFrolSoP0bWN9VoIlDn34-DMErXCehDEmy_zNc1MAFS_VzkqcCXGVkskNGqQdIMXuWaYoPe2IjIwunbdulfDHJuPORKSwxWVoIar07mPSPLDVthW-OMf4RC3cyVG8QCBm_0UdHsfYcqucNjAkwcadoIDVCckmdfuQumkAZCCbx0NvG8MqESHDh40I8Xtyo9pyUvMhnCUH_YbynoZyluvvCczJsIsIKGFtMTClR0wVFsJlWvnCIxdmO"/>
+</div>
+<h3 class="font-headline-md text-tertiary-container mb-1">Iris</h3>
+<p class="text-body-sm text-on-surface-variant italic">Wisdom &amp; Hope</p>
+</div>
+<!-- Daisy -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-outline hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A simple, elegant daisy with bright white petals and a sunny yellow center. The lighting is soft and diffused, creating a cheerful yet sophisticated mood. It stands out against the dark, translucent glass of the UI card, symbolizing innocence and new beginnings with a touch of modern digital artistry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnFCV_wYkmVth4lCRvmHOflYVTSV2Il8Y1Jorak-zj7XWiJZPLu0S2C-OSHjNOefMbcuWrQ_090bWJCgT0xNwRwfdeeLK1_7rWvAbj_gHeSUC15uDJdbwz4e8dEbe25j4e2MEpEGDFx0yWgYSs-GxuaTW11FIRADTKiSuIiCXKFbRVE59-_czagkCVevQUbX0uGNnYR9DCEIQQs8Cgg1GeIKKp3ctJf55bbLhE_lDgwqR_Q-XkTfQ_GWx2tHK1X2SdKI5fqwpHSsJE"/>
+</div>
+<h3 class="font-headline-md text-outline mb-1">Daisy</h3>
+<p class="text-body-sm text-on-surface-variant italic">Innocence</p>
+</div>
+<!-- Orchid -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-primary-fixed-dim hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="An exotic orchid with intricate patterns in shades of fuchsia and lavender. The flower is presented as a high-fidelity digital art piece, with sharp edges and fluid-like petal textures. The lighting creates a theatrical depth, making the orchid look like a rare prop on a mystical stage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlfky25MMMiOKteKonU018fZVg4ghoZn5ERG5t6bwvrQpCQRPrqkDoi-uKuMeUkZA1DGFPEWBwXFdHZii4v3dU6wsmxnPrzollzhflfdGd6rRRCIeYBpEkiSZT1CODI94ppkeZlbiA8JpI2yS8fkJTb5EjJ7JxWs63L2zx94WVLMogkQMIgddhMkFbFKx8oxfd8Lyky0akyYYz-aXwQ4obbzT-eet5MAM7NSmNJbdoM32K-4AbVCmnDPwB2pYQJzkjl8HNWCuifipf"/>
+</div>
+<h3 class="font-headline-md text-primary-fixed-dim mb-1">Orchid</h3>
+<p class="text-body-sm text-on-surface-variant italic">Exotic Beauty</p>
+</div>
+<!-- Peony -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-error hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A lush, full-bloomed peony with layers of soft pink petals. The image has a dreamy, blurred quality around the edges, focusing on the center of the bloom. This suggests a sense of prosperity and romance, tied together with the brand's immersive, evening-festival aesthetic and soft lighting effects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqIT8vzGL6IH1LSnnZR28rXVWM0a3hSoJtvW7BX9mGWpn74fO-vNzzDL5Uqeeb4bqiAW4zQI-QNr4ldYljTFEuv4JROstLYdsV3wNIX4p_HeFYYW4EvOEILeUniS_PjBJJa-RZDMhOATldkUnAmx3NfYsJv1jwfSpQgvsc_q0Sue20i8CxPBD4gQaFf8Oo08LXEQIi4chXYW5FpSHnv3RGEnBn3crl-Vb8XcFJPjf28HuLDMPJ6JhSUDfWI6sf8auDMvA5pciWeibc"/>
+</div>
+<h3 class="font-headline-md text-error mb-1">Peony</h3>
+<p class="text-body-sm text-on-surface-variant italic">Prosperity</p>
+</div>
+<!-- Lavender -->
+<div class="glass-panel group p-6 rounded-lg border-l-4 border-l-tertiary-fixed hover:translate-y-[-8px] transition-all duration-500 cursor-pointer">
+<div class="aspect-square mb-6 overflow-hidden rounded-md">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Several stalks of lavender against a twilight sky. The deep purples and blues of the plants blend seamlessly into the background, creating a sense of serenity and grace. The lighting is atmospheric, mimicking the blue-hour glow of an outdoor theater performance under the stars." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABty2J7QFL9jLgtQwGHbw83KyixyfckEskPRasx6RVyVlidl6Fx0JEPP1zARZK9Il-ctXITBSAPgRQFoPUdCj-Ls90B38Zv7AwoCR1GM3gCHEmUt7YSjHxSEWZ5lyXOv6TCv3zuQoBfWp_1fgCq3dWVxQ-LQbQFgtVEWk-oMYUBdemgsw6yrwyQiKspxnm7yWfzbWdjNnbKT6tbH_yYidr3MinP0ZLTRXHWdNu0fSpDWauWuWd8w7TipaR3q14yvhf2WD-NUvfRyL2"/>
+</div>
+<h3 class="font-headline-md text-tertiary-fixed mb-1">Lavender</h3>
+<p class="text-body-sm text-on-surface-variant italic">Serenity &amp; Grace</p>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex justify-between items-center mt-gutter">
+<button class="px-8 py-3 rounded-full border border-white/15 text-slate-300 font-label-caps uppercase tracking-widest hover:bg-white/5 active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">arrow_back</span>
+                PREVIOUS
+            </button>
+<div class="flex gap-2">
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+<div class="w-8 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+</div>
+<button class="brand-gradient-btn px-10 py-3 rounded-full text-white font-label-caps uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all flex items-center gap-2">
+                NEXT
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative bottom-0 w-full border-t border-white/15 bg-slate-950/80 backdrop-blur-xl flex flex-col items-center py-12 px-6 space-y-4 w-full">
+<div class="text-lg font-bold text-fuchsia-600 font-serif">Shakespeare Festival</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-serif text-sm italic text-slate-400 hover:text-white transition-all" href="#">Privacy Policy</a>
+<a class="font-serif text-sm italic text-slate-400 hover:text-white transition-all" href="#">Terms of Service</a>
+<a class="font-serif text-sm italic text-slate-400 hover:text-white transition-all" href="#">Contact Us</a>
+<a class="font-serif text-sm italic text-slate-400 hover:text-white transition-all" href="#">Sponsorship</a>
+</div>
+<p class="font-serif text-sm italic text-slate-500">© 2024 Shakespeare Festival. All Rights Reserved.</p>
+</footer>
+</body></html>

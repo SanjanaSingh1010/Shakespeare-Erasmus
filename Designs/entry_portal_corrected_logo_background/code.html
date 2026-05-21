@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shakespeare Festival Entry Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&amp;family=Poppins:wght@300;400;500&amp;family=Dancing+Script&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#F9B233",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#050505",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Poppins", "sans-serif"],
+                        script: ["Dancing Script", "cursive"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>.gradient-border-button {
+    position: relative;
+    background: linear-gradient(90deg, #A0238E, #E43D12);
+    box-shadow: 0 0 25px rgba(160, 35, 142, 0.4), 0 0 50px rgba(228, 61, 18, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.2)
+    }
+.bg-custom-mask {
+    background-image: linear-gradient(to right, rgba(5, 5, 5, 1) 40%, rgba(5, 5, 5, 0) 100%), url(https://lh3.googleusercontent.com/aida-public/AB6AXuDMkBjJUgLVf3t0oLuQOjLm7gTNWXfBEzk48OR5Jm6kzFwsrBO6jhjMfWkqNp-Rs1IP_tGQaU9mSsYij2ycMMvjeCzNKH6llPsHKVJbBaZG0BviTsyEGNgEq-y7dXfZ8nr1bFHHAfCn9pdDhEr-QpqVSHMWA3nGTtfh1qZS9kHLxSsmHRjS-XXWPdFKuxyeaf4YptbsPEKMreysdNJP_G6pRdVV-yBUVreJZdUfC9ERSlnZhfLZtLe784YviPDgVmMO6eZrSOvcNBl9);
+    background-size: cover;
+    background-position: center
+    }.artistic-bg {
+    background: radial-gradient(circle at 80% 50%, rgba(160, 35, 142, 0.4) 0%, transparent 60%), radial-gradient(circle at 90% 20%, rgba(228, 61, 18, 0.3) 0%, transparent 50%), radial-gradient(circle at 75% 80%, rgba(35, 154, 155, 0.3) 0%, transparent 50%)
+    }
+.ripple-container {
+    position: relative
+    }
+.ripple {
+    position: absolute;
+    border: 1px solid #E43D12;
+    border-radius: 50%;
+    animation: ripple-effect 2s infinite linear;
+    opacity: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+    }
+@keyframes ripple-effect {
+    0% {
+        width: 40px;
+        height: 40px;
+        opacity: 0.8;
+        } 100% {
+        width: 100px;
+        height: 100px;
+        opacity: 0;
+        }
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-body transition-colors duration-300 min-h-screen flex items-center justify-center p-4">
+<main class="relative w-full max-w-6xl aspect-[16/10] overflow-hidden rounded-3xl shadow-2xl bg-black border border-white/10">
+<div class="absolute inset-0 z-0">
+<img alt="Portrait of Shakespeare integrated with colorful energy explosion" class="absolute right-0 top-0 h-full w-2/3 object-cover object-left opacity-90 mix-blend-screen grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Ev-xrmGQxkFOMM0Zxg1Z-XtBYOGGmSrrQsrR4wIHcWTicKNf8iHuC_FzNwQT3oRcriJS8BKGLCKfe7JvPlnSv67mi5os5H7kbpNdWPH7-mbCn9jZUFoJOunfozQTzGkjxAWNbwq7mQWk4ILgbifTEAywu3DI7yeIP9CmIOivSNmIyl7CgGUhZHpgtwfpshaU2jBT9gULOYqOvwtsqOfKVuBUkRMcKWCy0UaKiFAefxSPAbZ6Y40_SDCWHesu1VepO_dqXIS5qZTf">
+<div class="absolute inset-0 artistic-bg"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
+<div class="absolute bottom-12 left-0 w-1/2 h-1/2 opacity-20 pointer-events-none">
+<svg class="w-full h-full stroke-primary fill-none stroke-[0.5]" viewBox="0 0 400 300">
+<ellipse cx="200" cy="200" rx="150" ry="60"></ellipse>
+<ellipse cx="200" cy="180" rx="130" ry="50"></ellipse>
+<path d="M50 200 L50 100 Q200 50 350 100 L350 200"></path>
+<path d="M100 180 L100 120"></path>
+<path d="M150 180 L150 110"></path>
+<path d="M250 180 L250 110"></path>
+<path d="M300 180 L300 120"></path>
+</svg>
+</div>
+</div>
+<header class="absolute top-0 left-0 right-0 p-10 flex justify-between items-start z-10">
+<div class="flex items-center gap-4 header-logo-container">
+<div class="w-20 h-20 flex items-center justify-center border-2 border-white/80 rounded-full overflow-hidden">
+<img alt="Craiova International Shakespeare Festival Logo" class="w-full h-full object-contain p-2" src="https://lh3.googleusercontent.com/aida/ADBb0uhPEKRo5KCsZBHvIKPDqDiqHUP-DdcNRA3EWfer9-R5QeqlyuACEnynEp3gEEDc2TvXzp--Nv2pPNIXM2Tit48G37bY5ZEPIFeBY6qw28poz6pnqWVk-5_IQEp8wQaNr1Qdm5qdizD3TAlYtmN-1gu6ui-YAGotBo6LVPo0JRNfiFF3QzA0YNFNB3x1jKh3VtXyGXGE2FgdcaPiycTkDf_KlcmfBKNxNzmQDwRVHhMs0bK6jnqL8aETiVkCCTDmr5aTYLILo2BkPzQ">
+</div>
+<div class="text-white">
+<p class="text-[10px] tracking-widest font-light leading-tight uppercase">Craiova<br>International<br>Shakespeare<br>Festival</p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-white/80 hover:text-white cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-sm">language</span>
+<span class="text-sm font-medium tracking-widest">EN</span>
+</div>
+</header>
+<div class="absolute inset-0 flex flex-col items-start justify-center px-20 z-10">
+<div class="max-w-xl">
+<p class="font-script text-4xl mb-2 text-[#A0238E]">Step into</p>
+<h1 class="font-display text-white text-7xl font-bold leading-[1.1] mb-6 tracking-tight">
+                    THE WORLD OF<br>SHAKESPEARE
+                </h1>
+<p class="text-primary/90 text-xl font-display italic mb-12">
+                    Stories. Emotions. Legacies. <span class="text-white/80 font-body not-italic text-lg block sm:inline">Yours to discover.</span>
+</p>
+<div class="flex flex-col items-center">
+<button class="gradient-border-button px-12 py-5 rounded-full text-white font-medium tracking-[0.2em] text-lg hover:scale-105 transition-transform duration-300">
+                        TOUCH TO BEGIN
+                    </button>
+<div class="mt-8 flex flex-col items-center">
+<div class="ripple-container mb-4">
+<div class="ripple"></div>
+<div class="ripple" style="animation-delay: 0.7s"></div>
+<div class="relative z-10 text-primary">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<nav class="absolute bottom-0 left-0 right-0 border-t border-white/10 bg-black/40 backdrop-blur-md z-20">
+<div class="flex justify-around items-center h-20 text-primary text-[10px] tracking-widest font-medium uppercase">
+<a class="flex items-center gap-3 px-8 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-xl group-hover:scale-110 transition-transform">menu_book</span>
+                    ABOUT THE FESTIVAL
+                </a>
+<div class="h-8 w-[1px] bg-white/10"></div>
+<a class="flex items-center gap-3 px-8 hover:text-white transition-colors group" href="#"></a>
+<div class="h-8 w-[1px] bg-white/10"></div>
+<a class="flex items-center gap-3 px-8 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-xl group-hover:scale-110 transition-transform">person</span>
+                    MY JOURNEY
+                </a>
+</div>
+</nav>
+<div class="absolute inset-0 pointer-events-none opacity-[0.03] mix-blend-overlay z-30 bg-[url('https://www.transparenttextures.com/patterns/natural-paper.png')]"></div>
+</main>
+<button class="fixed bottom-6 right-6 p-3 bg-primary text-black rounded-full shadow-lg z-50 hover:bg-white transition-colors" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-symbols-outlined block dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined hidden dark:block">light_mode</span>
+</button>
+
+
+</body></html>

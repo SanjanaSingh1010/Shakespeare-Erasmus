@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Discover Events - Shakespeare Erasmus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;600&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#1b1b1f",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#fface8",
+                        "outline": "#a08b98",
+                        "on-tertiary-fixed": "#002020",
+                        "on-primary-container": "#ffc3ec",
+                        "on-surface": "#e4e1e7",
+                        "error-container": "#93000a",
+                        "secondary": "#ffb4a2",
+                        "tertiary-fixed": "#8bf3f4",
+                        "on-surface-variant": "#d8c0ce",
+                        "inverse-surface": "#e4e1e7",
+                        "secondary-fixed-dim": "#ffb4a2",
+                        "on-tertiary": "#003737",
+                        "on-secondary-container": "#ffece8",
+                        "on-primary": "#5e0053",
+                        "on-primary-fixed": "#3a0033",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-high": "#2a292e",
+                        "primary-fixed": "#ffd7f0",
+                        "background": "#131317",
+                        "on-primary-fixed-variant": "#840076",
+                        "inverse-on-surface": "#303034",
+                        "tertiary": "#6ed7d7",
+                        "primary": "#fface8",
+                        "surface-container": "#1f1f23",
+                        "primary-container": "#a0238e",
+                        "outline-variant": "#53424d",
+                        "surface-container-lowest": "#0e0e12",
+                        "tertiary-container": "#006768",
+                        "surface-variant": "#353439",
+                        "primary-fixed-dim": "#fface8",
+                        "on-error": "#690005",
+                        "secondary-container": "#cf2e00",
+                        "surface-container-highest": "#353439",
+                        "inverse-primary": "#a32691",
+                        "on-secondary-fixed-variant": "#8a1c00",
+                        "on-background": "#e4e1e7",
+                        "secondary-fixed": "#ffdad2",
+                        "on-tertiary-fixed-variant": "#004f50",
+                        "surface-dim": "#131317",
+                        "on-secondary": "#621100",
+                        "surface": "#131317",
+                        "surface-bright": "#39393d",
+                        "on-tertiary-container": "#7de6e6",
+                        "on-secondary-fixed": "#3d0700",
+                        "tertiary-fixed-dim": "#6ed7d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-edge": "40px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "body-sm": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(15, 15, 20, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #A0238E 0%, #E43D12 50%, #239A9B 100%);
+        }
+        .spotlight {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(160, 35, 142, 0.15) 0%, rgba(13, 13, 23, 0) 70%);
+            filter: blur(80px);
+            z-index: -1;
+        }
+        .particle-overlay {
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-lg selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- Decorative Background Elements -->
+<div class="spotlight top-[-100px] left-[-100px]"></div>
+<div class="spotlight bottom-[-100px] right-[-100px]"></div>
+<div class="fixed inset-0 particle-overlay opacity-20 pointer-events-none"></div>
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-full flex flex-col bg-slate-950/40 backdrop-blur-xl h-screen w-64 border-r border-white/15 shadow-2xl z-50">
+<div class="p-8">
+<span class="text-2xl font-serif italic text-fuchsia-600 drop-shadow-[0_0_8px_rgba(160,35,142,0.6)] block">Shakespeare Erasmus</span>
+<span class="font-serif text-sm tracking-wide text-slate-400 mt-1 block">Modern Mysticism</span>
+</div>
+<nav class="flex-1 mt-4">
+<a class="flex items-center gap-3 px-6 py-4 text-slate-400 hover:bg-white/10 hover:text-fuchsia-300 transition-all" href="#">
+<span class="material-symbols-outlined">person_search</span>
+<span class="font-serif text-sm tracking-wide">Discover Yourself</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-slate-400 hover:bg-white/10 hover:text-fuchsia-300 transition-all" href="#">
+<span class="material-symbols-outlined">theater_comedy</span>
+<span class="font-serif text-sm tracking-wide">Meet the Character</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-fuchsia-400 bg-white/5 border-r-2 border-fuchsia-600 transition-all" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span class="font-serif text-sm tracking-wide">Discover Events</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-slate-400 hover:bg-white/10 hover:text-fuchsia-300 transition-all" href="#">
+<span class="material-symbols-outlined">local_florist</span>
+<span class="font-serif text-sm tracking-wide">Plant Your Legacy</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-slate-400 hover:bg-white/10 hover:text-fuchsia-300 transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+<span class="font-serif text-sm tracking-wide">Explore the World</span>
+</a>
+</nav>
+<!-- Sidebar Promo Card -->
+<div class="p-4 mt-auto">
+<div class="glass-panel p-4 rounded-lg overflow-hidden group cursor-pointer transition-transform duration-300 hover:scale-[1.02]">
+<div class="h-24 w-full rounded-md overflow-hidden mb-3">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A cinematic night shot of an ancient European theater venue during a prestigious festival. The scene is illuminated by dramatic purple and blue spotlights casting long shadows across the architectural details. The atmosphere is one of high-end mystery and creative energy, blending classical heritage with a modern, artistic digital lighting aesthetic. Tiny glowing particles float in the air, adding a touch of mystical wonder to the professional festival grounds." src="https://lh3.googleusercontent.com/aida/ADBb0uhPEKRo5KCsZBHvIKPDqDiqHUP-DdcNRA3EWfer9-R5QeqlyuACEnynEp3gEEDc2TvXzp--Nv2pPNIXM2Tit48G37bY5ZEPIFeBY6qw28poz6pnqWVk-5_IQEp8wQaNr1Qdm5qdizD3TAlYtmN-1gu6ui-YAGotBo6LVPo0JRNfiFF3QzA0YNFNB3x1jKh3VtXyGXGE2FgdcaPiycTkDf_KlcmfBKNxNzmQDwRVHhMs0bK6jnqL8aETiVkCCTDmr5aTYLILo2BkPzQ"/>
+</div>
+<span class="font-label-caps text-[10px] text-primary block mb-1">PROMOTION</span>
+<h4 class="font-headline-md text-xs leading-tight text-white mb-2 uppercase tracking-widest">Craiova International Shakespeare Festival</h4>
+<button class="brand-gradient text-white text-[10px] py-1 px-3 rounded-full font-label-caps w-full">Book Tickets</button>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 flex-1 min-h-screen relative">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex justify-between items-center px-8 w-full h-16 bg-slate-950/40 backdrop-blur-xl border-b border-white/10 shadow-none">
+<div class="flex items-center gap-6">
+<h1 class="text-xl font-serif text-white tracking-tighter">Shakespeare Erasmus</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<input class="bg-[#0F0F14] border border-white/10 rounded-full py-1.5 px-10 text-sm focus:border-fuchsia-600 focus:ring-0 transition-all w-64 font-body-sm" placeholder="Search events..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-lg">search</span>
+</div>
+<button class="text-slate-300 hover:text-fuchsia-400 transition-colors p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-slate-300 hover:text-fuchsia-400 transition-colors p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Content Area -->
+<div class="p-12 max-w-[1200px] mx-auto">
+<!-- Page Header -->
+<section class="mb-12">
+<h2 class="font-display-lg text-white mb-4">DISCOVER EVENTS</h2>
+<p class="font-headline-md text-slate-400 max-w-2xl italic">Explore plays and performances at the Craiova International Shakespeare Festival.</p>
+</section>
+<!-- Filter Tabs -->
+<section class="mb-section-gap">
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<button class="brand-gradient text-white px-8 py-2.5 rounded-full font-label-caps text-sm shadow-[0_0_15px_rgba(160,35,142,0.4)] whitespace-nowrap">ALL EVENTS</button>
+<button class="glass-panel text-slate-300 border-white/20 px-8 py-2.5 rounded-full font-label-caps text-sm hover:border-primary transition-all whitespace-nowrap">PLAYS</button>
+<button class="glass-panel text-slate-300 border-white/20 px-8 py-2.5 rounded-full font-label-caps text-sm hover:border-primary transition-all whitespace-nowrap">WORKSHOPS</button>
+<button class="glass-panel text-slate-300 border-white/20 px-8 py-2.5 rounded-full font-label-caps text-sm hover:border-primary transition-all whitespace-nowrap">TALKS</button>
+<button class="glass-panel text-slate-300 border-white/20 px-8 py-2.5 rounded-full font-label-caps text-sm hover:border-primary transition-all whitespace-nowrap">EXHIBITIONS</button>
+</div>
+</section>
+<!-- Event Schedule List -->
+<section class="space-y-gutter">
+<!-- Event 1: Hamlet -->
+<div class="glass-panel rounded-lg overflow-hidden flex flex-col md:flex-row group transition-all duration-500 hover:border-fuchsia-600/50">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A dramatic and intensely lit portrait of a stage actor performing as Hamlet. The lighting is high-contrast, with a deep magenta spotlight highlighting the actor's focused expression as they hold a skull. The background is a velvety deep black with subtle floating particles, reminiscent of a high-end theatrical production. The aesthetic is modern mysticism, blending classical drama with contemporary artistic lighting and atmospheric depth." src="https://lh3.googleusercontent.com/aida/ADBb0ujZxrr91QmXTdwGzSkjsu1IHZe7rsVIU95YM94RgGu4vUMcnyaSBlUrl-QHRfh8yCiPjCvoZCw3G_M3jFho78U9XetrqUIhCoCKK8z8juPlV4FJ9-2rofEq0Zw687oL5TR2fodf3VIdGlsXgRv484B-0TFNYlN458ng3YTqPajO9Oxw-BHzuA6Gg2Ex2TesC1MKPnukxzGmNwBtT3HVKKQUOXz8MwasVIcvR-bWBDXrJU1ljJLUjKEKobTuenUm700Mf_kjER-Xe6Y"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-6">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-3 py-1 rounded-full text-[10px] font-label-caps shadow-[0_0_10px_rgba(16,185,129,0.3)]">LIVE NOW</span>
+<span class="text-slate-500 text-sm font-label-caps">DRAMA • TRAGEDY</span>
+</div>
+<h3 class="font-display-lg text-4xl text-white mb-2">HAMLET</h3>
+<div class="flex items-center gap-4 text-slate-400 font-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 7:30 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Marin Sorescu National Theatre</span>
+</div>
+</div>
+<button class="p-3 rounded-full glass-panel hover:text-fuchsia-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of a diverse theater enthusiast in a dimly lit, high-end festival setting." src="https://lh3.googleusercontent.com/aida/ADBb0uirn8p6gDejZ0LzXNQ8oL6bllaHpMv9iaalBCBpvK1kD-X1A9gv91HFbgD6zfg0lGVPISwneKNubTuurpQUbQz8whZT2URAVXoqvVZ0cxgw3MmQyXtngmrygaVGgwq6ytaXS2y0iscSyw0MOYGjZE8KDlf1Dix1T65CAWOwvge1T6FVYdD7df0iH7mVcgrptxbf8Vx8fZbNWmY6oIgRJYgBO35gfJui5gp7G8TB3XiBslaFPoa3lj6rByDppyzeyLEi_T6ItRbh1w"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of an artist at a modern theatrical event." src="https://lh3.googleusercontent.com/aida/ADBb0ugNTQ-fSApi_XEytk_Ux8p8VyLQgiXmh03r6-kJ3OoT9CwWdL5JylWIg8jDq_TbX7qnehu2n4VKCIbOHHG08yH-8SVErzOoB2UtCxoaCOTUKnOIhJBJiYyTSBhB_lFOII5bd8pPFXxENV3UzLjRbH5EXpFU2O1XmPZsqmuVDNoLmQf6zGs-aHLiyFC0UTKGPTaqf0atmhzjLXvObyj62eL2CFeaz84HV-wkOZxk1JpxJqc8SKwB3hAGb2Jv8QzttRihhAEjJjIH-yY"/>
+</div>
+<div class="flex items-center justify-center w-8 h-8 rounded-full border-2 border-background bg-surface-container text-[10px] text-white font-label-caps">
+                                        +42
+                                    </div>
+</div>
+<button class="glass-panel text-white border-white/20 px-8 py-3 rounded-full font-label-caps text-xs hover:bg-white/5 transition-all">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Event 2: Romeo & Juliet -->
+<div class="glass-panel rounded-lg overflow-hidden flex flex-col md:flex-row group transition-all duration-500 hover:border-orange-500/50">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A breathtakingly romantic stage scene depicting Romeo and Juliet on a balcony. The lighting is warm and ethereal, with golden hues and soft blue moonlight creating a mystical, cinematic atmosphere. The set design features intricate classical architecture blended with modern minimalist elements. Floating digital dust particles add a layer of magical realism to the scene, emphasizing the dreamlike quality of the performance." src="https://lh3.googleusercontent.com/aida/ADBb0uhQ9by5vH2OA4Lw-71S7K3hTQxSAw4W5vP98mlNVs6anO5qIL2ysbIhExEKnMT63NPm8Xg4k7L1iAx3RxkytlJEnsYPmCaI-vkXf3XozkHQ7RZOz9GwMxteoJAmxvCgMlfWMmtzTQXHc6l2Yn2SC_vSLtUVhJy9_EVlR1wnO2UDzOM_iGPwpF-jxUihtq0YFLvXiEjm0p39VnJwdJysGGEOjV4KceuufiLHxz5XIyj689vOidbRxtZZWITRYrs5BhXw6nRsd6J651Q"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-6">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-orange-500/20 text-orange-400 border border-orange-500/30 px-3 py-1 rounded-full text-[10px] font-label-caps shadow-[0_0_10px_rgba(249,115,22,0.3)]">STARTS SOON</span>
+<span class="text-slate-500 text-sm font-label-caps">ROMANCE • CLASSIC</span>
+</div>
+<h3 class="font-display-lg text-4xl text-white mb-2">ROMEO &amp; JULIET</h3>
+<div class="flex items-center gap-4 text-slate-400 font-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 8:00 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> The Colibri Theatre</span>
+</div>
+</div>
+<button class="p-3 rounded-full glass-panel hover:text-fuchsia-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up profile of a festival attendee." src="https://lh3.googleusercontent.com/aida/ADBb0ugNTQ-fSApi_XEytk_Ux8p8VyLQgiXmh03r6-kJ3OoT9CwWdL5JylWIg8jDq_TbX7qnehu2n4VKCIbOHHG08yH-8SVErzOoB2UtCxoaCOTUKnOIhJBJiYyTSBhB_lFOII5bd8pPFXxENV3UzLjRbH5EXpFU2O1XmPZsqmuVDNoLmQf6zGs-aHLiyFC0UTKGPTaqf0atmhzjLXvObyj62eL2CFeaz84HV-wkOZxk1JpxJqc8SKwB3hAGb2Jv8QzttRihhAEjJjIH-yY"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of a theatre student." src="https://lh3.googleusercontent.com/aida/ADBb0uirn8p6gDejZ0LzXNQ8oL6bllaHpMv9iaalBCBpvK1kD-X1A9gv91HFbgD6zfg0lGVPISwneKNubTuurpQUbQz8whZT2URAVXoqvVZ0cxgw3MmQyXtngmrygaVGgwq6ytaXS2y0iscSyw0MOYGjZE8KDlf1Dix1T65CAWOwvge1T6FVYdD7df0iH7mVcgrptxbf8Vx8fZbNWmY6oIgRJYgBO35gfJui5gp7G8TB3XiBslaFPoa3lj6rByDppyzeyLEi_T6ItRbh1w"/>
+</div>
+<div class="flex items-center justify-center w-8 h-8 rounded-full border-2 border-background bg-surface-container text-[10px] text-white font-label-caps">
+                                        +118
+                                    </div>
+</div>
+<button class="glass-panel text-white border-white/20 px-8 py-3 rounded-full font-label-caps text-xs hover:bg-white/5 transition-all">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Event 3: Macbeth -->
+<div class="glass-panel rounded-lg overflow-hidden flex flex-col md:flex-row group transition-all duration-500 hover:border-purple-600/50">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A dark and atmospheric scene of Macbeth seated upon a rugged, minimalist throne. The stage is bathed in deep indigo and blood-red lighting, creating a sense of foreboding and mystical tension. Shadows are long and dramatic, with silhouettes of moving figures in the hazy background. The aesthetic is cinematic and editorial, using glass-like reflections on the floor and subtle digital spark effects to suggest the supernatural elements of the play." src="https://lh3.googleusercontent.com/aida/ADBb0ujDI6NN__x6JqLXtj3FBUoVyiMNhH8Fq8rIoGTZ9F-sL5RCamQn1d-mlijM-C6080JneYrqRjZ1Ypy-X_gvcMbRGz8R7B4JFjPLMHXYUv7nsSWBbyiaf0V_rG-PkA-RcN8YMtCjWBMG5HJSbYjrAV20copLtZ-nwHHY4QRWifLy7tqKwUgeE3-Tcb6p7-wIL5G1hiTZ-_R-bnMzx8ohfg_5nDXelj4vC72F78HVGaiGxxQdGli5EiCPkr2mjy1Q_AyU6diJzUwd--g"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-6">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-purple-500/20 text-purple-400 border border-purple-500/30 px-3 py-1 rounded-full text-[10px] font-label-caps shadow-[0_0_10px_rgba(168,85,247,0.3)]">UPCOMING</span>
+<span class="text-slate-500 text-sm font-label-caps">TRAGEDY • SUPERNATURAL</span>
+</div>
+<h3 class="font-display-lg text-4xl text-white mb-2">MACBETH</h3>
+<div class="flex items-center gap-4 text-slate-400 font-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 9:00 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> National College 'Carol I'</span>
+</div>
+</div>
+<button class="p-3 rounded-full glass-panel hover:text-fuchsia-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a young artist." src="https://lh3.googleusercontent.com/aida/ADBb0uirn8p6gDejZ0LzXNQ8oL6bllaHpMv9iaalBCBpvK1kD-X1A9gv91HFbgD6zfg0lGVPISwneKNubTuurpQUbQz8whZT2URAVXoqvVZ0cxgw3MmQyXtngmrygaVGgwq6ytaXS2y0iscSyw0MOYGjZE8KDlf1Dix1T65CAWOwvge1T6FVYdD7df0iH7mVcgrptxbf8Vx8fZbNWmY6oIgRJYgBO35gfJui5gp7G8TB3XiBslaFPoa3lj6rByDppyzeyLEi_T6ItRbh1w"/>
+</div>
+<div class="flex items-center justify-center w-8 h-8 rounded-full border-2 border-background bg-surface-container text-[10px] text-white font-label-caps">
+                                        +28
+                                    </div>
+</div>
+<button class="glass-panel text-white border-white/20 px-8 py-3 rounded-full font-label-caps text-xs hover:bg-white/5 transition-all">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Event 4: The Tempest -->
+<div class="glass-panel rounded-lg overflow-hidden flex flex-col md:flex-row group transition-all duration-500 hover:border-teal-500/50">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A mystical and powerful stage depiction of a ship caught in a stylized storm from Shakespeare's The Tempest. The waves are represented by fluid, translucent fabrics and digital projections in shades of deep teal and electric blue. A central figure stands on the deck amidst swirling glowing particles that represent Prospero's magic. The lighting is dynamic, with flashes of cool white light simulating magical lightning against a dark, immersive background." src="https://lh3.googleusercontent.com/aida/ADBb0uh6yu2BHHtZX2OzGtnpRYmV82fS1Pw1da8cqqkedQV_AVFE3r1M-7_c_ICdutnmvd0kZlO3cnclshzFPDqAYt645qU-v6rkY4F1H12mMPDpcvaY068bKQimurTqR_dPZ418xdP1CDg677uGE6iQyjSMo5dDYbAjRmtrRWrx24Up721VTqwBa9SbXjEBETila2g8rzl7a84UQiqBCabKyBV9KUFJkbD92SzaT8OVmrDh42Tk49naG1VbWQcxSv5I0TH637wJYl7Mug"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-6">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-teal-500/20 text-teal-400 border border-teal-500/30 px-3 py-1 rounded-full text-[10px] font-label-caps shadow-[0_0_10px_rgba(20,184,166,0.3)]">TOMORROW</span>
+<span class="text-slate-500 text-sm font-label-caps">COMEDY • FANTASY</span>
+</div>
+<h3 class="font-display-lg text-4xl text-white mb-2">THE TEMPEST</h3>
+<div class="flex items-center gap-4 text-slate-400 font-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 7:00 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Marin Sorescu National Theatre</span>
+</div>
+</div>
+<button class="p-3 rounded-full glass-panel hover:text-fuchsia-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of an arts professional." src="https://lh3.googleusercontent.com/aida/ADBb0ugNTQ-fSApi_XEytk_Ux8p8VyLQgiXmh03r6-kJ3OoT9CwWdL5JylWIg8jDq_TbX7qnehu2n4VKCIbOHHG08yH-8SVErzOoB2UtCxoaCOTUKnOIhJBJiYyTSBhB_lFOII5bd8pPFXxENV3UzLjRbH5EXpFU2O1XmPZsqmuVDNoLmQf6zGs-aHLiyFC0UTKGPTaqf0atmhzjLXvObyj62eL2CFeaz84HV-wkOZxk1JpxJqc8SKwB3hAGb2Jv8QzttRihhAEjJjIH-yY"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young attendee." src="https://lh3.googleusercontent.com/aida/ADBb0uirn8p6gDejZ0LzXNQ8oL6bllaHpMv9iaalBCBpvK1kD-X1A9gv91HFbgD6zfg0lGVPISwneKNubTuurpQUbQz8whZT2URAVXoqvVZ0cxgw3MmQyXtngmrygaVGgwq6ytaXS2y0iscSyw0MOYGjZE8KDlf1Dix1T65CAWOwvge1T6FVYdD7df0iH7mVcgrptxbf8Vx8fZbNWmY6oIgRJYgBO35gfJui5gp7G8TB3XiBslaFPoa3lj6rByDppyzeyLEi_T6ItRbh1w"/>
+</div>
+<div class="flex items-center justify-center w-8 h-8 rounded-full border-2 border-background bg-surface-container text-[10px] text-white font-label-caps">
+                                        +215
+                                    </div>
+</div>
+<button class="glass-panel text-white border-white/20 px-8 py-3 rounded-full font-label-caps text-xs hover:bg-white/5 transition-all">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer / Next Section Hint -->
+<section class="mt-section-gap mb-12 text-center">
+<div class="inline-block glass-panel p-8 rounded-xl max-w-xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">theater_comedy</span>
+<h4 class="font-headline-md text-white mb-2">More acts to follow...</h4>
+<p class="font-body-sm text-slate-400 mb-6">New workshops and satellite performances are added daily. Subscribe to get the latest updates from the stage.</p>
+<div class="flex gap-4 justify-center">
+<input class="bg-[#0F0F14] border border-white/10 rounded-full px-6 py-2 text-sm focus:border-fuchsia-600 focus:ring-0 font-body-sm w-full max-w-[200px]" placeholder="Enter your email" type="email"/>
+<button class="brand-gradient text-white px-6 py-2 rounded-full font-label-caps text-xs">NOTIFY ME</button>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

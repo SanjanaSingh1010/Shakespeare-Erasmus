@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .magic-glow {
+            box-shadow: 0 0 30px rgba(160, 35, 142, 0.4);
+        }
+        .particle-overlay {
+            background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        body {
+            background-color: #131317;
+            overflow-x: hidden;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e4e1e7",
+                        "on-primary": "#5e0053",
+                        "primary": "#fface8",
+                        "background": "#131317",
+                        "surface-container-highest": "#353439",
+                        "outline": "#a08b98",
+                        "on-secondary-fixed": "#3d0700",
+                        "on-primary-fixed-variant": "#840076",
+                        "primary-fixed-dim": "#fface8",
+                        "inverse-surface": "#e4e1e7",
+                        "primary-container": "#a0238e",
+                        "inverse-on-surface": "#303034",
+                        "tertiary-fixed-dim": "#6ed7d7",
+                        "tertiary-fixed": "#8bf3f4",
+                        "surface-variant": "#353439",
+                        "surface-dim": "#131317",
+                        "surface-container-high": "#2a292e",
+                        "secondary-container": "#cf2e00",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e12",
+                        "on-tertiary-fixed-variant": "#004f50",
+                        "surface-tint": "#fface8",
+                        "on-tertiary-fixed": "#002020",
+                        "tertiary-container": "#006768",
+                        "secondary": "#ffb4a2",
+                        "surface-container-low": "#1b1b1f",
+                        "surface-container": "#1f1f23",
+                        "surface": "#131317",
+                        "secondary-fixed-dim": "#ffb4a2",
+                        "primary-fixed": "#ffd7f0",
+                        "on-tertiary-container": "#7de6e6",
+                        "error-container": "#93000a",
+                        "secondary-fixed": "#ffdad2",
+                        "on-surface-variant": "#d8c0ce",
+                        "outline-variant": "#53424d",
+                        "on-tertiary": "#003737",
+                        "surface-bright": "#39393d",
+                        "on-secondary": "#621100",
+                        "on-primary-container": "#ffc3ec",
+                        "inverse-primary": "#a32691",
+                        "error": "#ffb4ab",
+                        "tertiary": "#6ed7d7",
+                        "on-surface": "#e4e1e7",
+                        "on-primary-fixed": "#3a0033",
+                        "on-secondary-container": "#ffece8",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#8a1c00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "body-sm": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-on-surface font-body-lg">
+<!-- Background Immersive Environment -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest to-background"></div>
+<div class="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-primary-container/20 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-secondary-container/10 rounded-full blur-[100px]"></div>
+<img class="w-full h-full object-cover opacity-30 mix-blend-overlay" data-alt="A magical night garden inspired by Shakespearean aesthetics, featuring deep violet and indigo shadows. The landscape is filled with ancient, gnarled trees and lush foliage illuminated by soft, ethereal glows. Glowing digital flowers in vibrant fuchsia and gold are scattered across the grass, casting long, soft shadows. The overall mood is immersive and mystical, with a cinematic quality that suggests a high-end theatrical production under a starlit sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwNquBcYFQqVv95CqVGskjEjJ7Gw3fZg4wTQEbaJQ4osB6b5IOHIVzrc7PMeg6nvAqIzIqUyfWgu5DOBvCrv8P534_NqEnb057uHsqFLqKe03I6P-Xkyrm1KeK61m7MYcyUQMoC3IO7IE3Xlv3tQjRrmvB1KxlJhO2pEKsDtFGzk9bwITT-Ms9-_3_6zpbg6Z1yUHxwMbr77LbidZG_L6j03y_5JmfUwJrfZshpK5pqxt78rg5LxAeDPAK-gQvEExeG1MzSGjxdYrZ"/>
+<div class="absolute inset-0 particle-overlay opacity-20"></div>
+</div>
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-10 py-4 max-w-7xl mx-auto rounded-full border border-white/15 mt-6 mx-auto bg-white/10 backdrop-blur-lg dark:bg-slate-950/20 shadow-[0_8px_32px_0_rgba(160,35,142,0.2)]">
+<div class="text-2xl font-serif font-bold text-white tracking-tighter">Shakespeare Erasmus</div>
+<nav class="hidden md:flex items-center space-x-8 font-serif font-medium tracking-wide">
+<a class="text-fuchsia-400 border-b-2 border-fuchsia-500 pb-1" href="#">Garden</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#">Globe</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#">Festival</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center space-x-6">
+<span class="material-symbols-outlined text-white/70 hover:text-white cursor-pointer transition-all">search</span>
+<span class="material-symbols-outlined text-white/70 hover:text-white cursor-pointer transition-all">account_circle</span>
+<button class="bg-primary-container text-white px-6 py-2 rounded-full font-serif font-medium tracking-wide hover:scale-95 active:scale-90 transition-transform">
+                Join Experience
+            </button>
+</div>
+</header>
+<main class="relative z-10 min-h-screen pt-32 px-12 max-w-container-max mx-auto">
+<!-- Garden Statistics Panel -->
+<div class="absolute top-32 right-12 glass-panel p-8 rounded-lg w-80 space-y-6">
+<div class="space-y-1">
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Total Flowers Planted</p>
+<h2 class="font-headline-md text-headline-md text-primary">1,248</h2>
+</div>
+<div class="space-y-1 border-t border-white/10 pt-4">
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Flowers Today</p>
+<h3 class="font-headline-md text-[28px] text-tertiary">86</h3>
+</div>
+<div class="space-y-1 border-t border-white/10 pt-4">
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">People Participated</p>
+<h3 class="font-headline-md text-[28px] text-secondary">532</h3>
+</div>
+</div>
+<!-- Interactive Garden Elements (Mocked as hotspots) -->
+<div class="mt-40 grid grid-cols-12 gap-gutter relative h-[500px]">
+<!-- Hotspot 1 -->
+<div class="absolute top-1/4 left-1/3 group cursor-pointer">
+<div class="w-6 h-6 bg-primary rounded-full magic-glow animate-pulse"></div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+<div class="glass-panel px-4 py-2 rounded-full whitespace-nowrap">
+<span class="font-label-caps text-label-caps text-white">Elena Vance</span>
+</div>
+</div>
+</div>
+<!-- Hotspot 2 (Active/Featured) -->
+<div class="absolute bottom-1/4 left-1/2 group cursor-pointer scale-125">
+<div class="w-8 h-8 bg-tertiary rounded-full magic-glow shadow-[0_0_40px_rgba(110,215,215,0.6)]"></div>
+</div>
+<!-- Hotspot 3 -->
+<div class="absolute top-1/2 right-1/4 group cursor-pointer">
+<div class="w-6 h-6 bg-secondary rounded-full magic-glow animate-pulse"></div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+<div class="glass-panel px-4 py-2 rounded-full whitespace-nowrap">
+<span class="font-label-caps text-label-caps text-white">Julian Thorne</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Flower Popup -->
+<div class="fixed bottom-40 left-1/2 -translate-x-1/2 w-full max-w-xl">
+<div class="glass-panel p-10 rounded-lg relative overflow-hidden border-fuchsia-500/30">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary-container/10 blur-3xl rounded-full"></div>
+<div class="relative space-y-4 text-center">
+<div class="flex justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-weight="fill">local_florist</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-on-surface">A Bloom from the Heart</h4>
+<p class="font-display-lg text-[22px] font-medium italic leading-relaxed text-on-background">
+                        "All the world's a stage, and all the men and women merely players."
+                    </p>
+<div class="pt-4 flex items-center justify-center space-x-3">
+<div class="w-8 h-[1px] bg-outline-variant"></div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Aarav Sharma</span>
+<div class="w-8 h-[1px] bg-outline-variant"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Search Bar -->
+<div class="fixed bottom-12 left-1/2 -translate-x-1/2 w-full max-w-2xl px-6">
+<div class="relative group">
+<div class="absolute inset-y-0 left-6 flex items-center">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest/80 backdrop-blur-xl border border-white/10 rounded-full py-4 pl-14 pr-6 text-on-surface placeholder-white/30 focus:outline-none focus:border-primary-container transition-all shadow-2xl" placeholder="Search by name or message..." type="text"/>
+<div class="absolute inset-y-0 right-4 flex items-center">
+<button class="bg-primary-container/20 hover:bg-primary-container/40 text-primary px-6 py-2 rounded-full font-label-caps text-[10px] uppercase tracking-widest transition-colors">
+                        Discover
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative z-10 w-full flex flex-col md:flex-row justify-between items-center px-12 py-20 mt-[120px] bg-transparent border-t border-white/5 space-y-8 md:space-y-0">
+<div class="font-serif text-sm uppercase tracking-widest text-white/40">
+            © 2024 Shakespeare Erasmus. Crafted with Modern Mysticism.
+        </div>
+<div class="flex space-x-12">
+<a class="font-serif text-sm uppercase tracking-widest text-white/40 hover:text-fuchsia-300 transition-colors" href="#">Archives</a>
+<a class="font-serif text-sm uppercase tracking-widest text-white/40 hover:text-fuchsia-300 transition-colors" href="#">Press Kit</a>
+<a class="font-serif text-sm uppercase tracking-widest text-white/40 hover:text-fuchsia-300 transition-colors" href="#">Privacy</a>
+<a class="font-serif text-sm uppercase tracking-widest text-white/40 hover:text-fuchsia-300 transition-colors" href="#">Accessibility</a>
+</div>
+</footer>
+</body></html>
